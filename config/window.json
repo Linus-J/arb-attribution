@@ -1,0 +1,10 @@
+{
+  "start_utc": "2026-12-07T00:00:00+00:00",
+  "end_utc": "2026-12-13T23:59:59+00:00",
+  "first_block": 26574610,
+  "last_block": 26624786,
+  "n_blocks": 50177,
+  "first_block_ts": 1796601611,
+  "last_block_ts": 1797206399,
+  "note": "Window must end before Glamsterdam/ePBS activates on mainnet."
+}

@@ -1,0 +1,4912 @@
+[
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0x82334df3952353a4d2e035989f7b1f7b61dbb0f1d5fc73a60f0b54e8b2380b8c",
+  "etherscan": "https://etherscan.io/tx/0x82334df3952353a4d2e035989f7b1f7b61dbb0f1d5fc73a60f0b54e8b2380b8c",
+  "block_number": 26596080,
+  "tx_index": 136,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x04e204766715b3364deac604ad885986049447c23622d8cf3e583c246d14a719",
+   "0x00b9edc1583bf6ef09ff3a09f6c23ecb57fd7d0bb75625717ec81eed181e22d7"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   750,
+   125
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 1.8814147935006e-05,
+  "gross_profit_eth": 1.8814147935006e-05,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 1.7146935724222e-05,
+  "priority_fee_eth": 4.21195615688e-06,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 4.21195615688e-06,
+  "base_fee_eth": 1.265300759404e-05,
+  "fee_recipient": "0xdadb0d80178819f2319190d340ce9a924f783711",
+  "tx_from": "0x8144b9c74895902adf0ad5bd9c057961020ded65",
+  "tx_to": "0x0c8c5891a41078cef36970932d5c05dc1de7288b",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0x942f85bd65e70577ebd079d74df7518642553b19dc0ba420863d2355927ef527",
+  "etherscan": "https://etherscan.io/tx/0x942f85bd65e70577ebd079d74df7518642553b19dc0ba420863d2355927ef527",
+  "block_number": 26616262,
+  "tx_index": 0,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "Temo",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x4602e48a5b2e53f83b9bacf36249ccd443b3a430",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0xd676e25c52795ac13c3d056dd0415f97617b5b78cc9b29c6cb74ef200bfd0e98",
+   "0xa77929a041f5d7c1ba38ad6169ac6744f0a563ebf0b905f2c5744ae6d4ddd2f0"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   0,
+   100900
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.001545048224623836,
+  "gross_profit_eth": 0.001545048224623836,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.001545048224623836,
+  "priority_fee_eth": 0.001524104055452884,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.001524104055452884,
+  "base_fee_eth": 6.481643375761e-06,
+  "fee_recipient": "0xfb74767c1ce1aada0a0e114441173b57f8c1571b",
+  "tx_from": "0x004b38217d000000001e4f000034a6f30026bf1c",
+  "tx_to": "0x009a8dbad7000f0000009b002d050058ca881b57",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0xc5541fd80e74d50dceebb01b27e5adedf9c8d5e5757de99e3bcaa5a16335c47c",
+  "etherscan": "https://etherscan.io/tx/0xc5541fd80e74d50dceebb01b27e5adedf9c8d5e5757de99e3bcaa5a16335c47c",
+  "block_number": 26578363,
+  "tx_index": 115,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+   "0x21c67e77068de97969ba93d4aab21826d33ca12bb9f565d8496e8fda8a82ca27"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   100,
+   625
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.00027932090788291,
+  "gross_profit_eth": 0.00027932090788291,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.00027932090788291,
+  "priority_fee_eth": 1.6424131434048e-05,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 1.6424131434048e-05,
+  "base_fee_eth": 4.2487399828512e-05,
+  "fee_recipient": "0xfb74767c1ce1aada0a0e114441173b57f8c1571b",
+  "tx_from": "0xff188a4407a36f907f15e572c28ddf106f0e2c90",
+  "tx_to": "0x1af1dd1cd707757c176a9d608fb13a0e3222490f",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0x202043003940fd012ee5fe0770fcb39bacbb76c309a2e9e54b14bab045611a03",
+  "etherscan": "https://etherscan.io/tx/0x202043003940fd012ee5fe0770fcb39bacbb76c309a2e9e54b14bab045611a03",
+  "block_number": 26589999,
+  "tx_index": 234,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "FET",
+   "OCEAN",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xaea46a60368a7bd060eec7df8cba43b7ef41ad85",
+   "0x967da4048cd07ab37855c090aaf366e4ce1b9f48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x744159757cac173a7a3ecf5e97adb10d1a725377",
+   "0x2f91b64b23b9ad51de844bbfc4d21fbbf90b45f5",
+   "0x9b7dad79fc16106b47a3dab791f389c167e15eb0"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v3",
+   "uniswap_v2"
+  ],
+  "fees_ppm": [
+   3000,
+   10000,
+   3000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 2.4787924391216e-05,
+  "gross_profit_eth": 2.4787924391216e-05,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 2.4787924391216e-05,
+  "priority_fee_eth": 7.31089782544e-07,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 7.31089782544e-07,
+  "base_fee_eth": 2.4056834548648e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0xae2fc483527b8ef99eb5d9b44875f005ba1fae13",
+  "tx_to": "0x1f2f10d1c40777ae1da742455c65828ff36df387",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0x0ab338f2afd2260bd76f645b348815d0c46b8ae585e8fec8a35678acd30116e4",
+  "etherscan": "https://etherscan.io/tx/0x0ab338f2afd2260bd76f645b348815d0c46b8ae585e8fec8a35678acd30116e4",
+  "block_number": 26617732,
+  "tx_index": 223,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "DXN",
+   "XenBurner",
+   "XEN",
+   "WETH",
+   "DXN"
+  ],
+  "path_tokens": [
+   "0x80f0c1c49891dcfdd40b6e0f960f84e6042bcb6f",
+   "0x7e3d39398c9574e1b4f9510fd37aa3a47d602cdd",
+   "0x06450dee7fd2fb8e39061434babcfc05599a6fb8",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x80f0c1c49891dcfdd40b6e0f960f84e6042bcb6f"
+  ],
+  "path_cycles": [
+   4
+  ],
+  "path_pools": [
+   "0x2c5648db735542b68db9c51060b0749a09752f3c",
+   "0xef47c512b5cb1747aabc1a6243a7d8325e810770",
+   "0x2a9d2ba41aba912316d16742f259412b681898db",
+   "0x7f808fd904ffa3eb6a6f259e6965fb1466a05372"
+  ],
+  "venues": [
+   "uniswap_v2",
+   "uniswap_v2",
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   3000,
+   3000,
+   10000,
+   10000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 2.0308545962971e-05,
+  "gross_profit_eth": 2.0308545962971e-05,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 2.0308545962971e-05,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 4.20913761958e-07,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 4.20913761958e-07,
+  "base_fee_eth": 1.9826798804769e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x5b7fa86ee7df2df224868f75de357686aa4e718b",
+  "tx_to": "0x2b66a829e1d7fb12852f98e5ed745a0414e6bc91",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0xa8f0930778ca1e73d327aa61c59ce6a605a1e12a2754c8ca2c12d9e86389079b",
+  "etherscan": "https://etherscan.io/tx/0xa8f0930778ca1e73d327aa61c59ce6a605a1e12a2754c8ca2c12d9e86389079b",
+  "block_number": 26584165,
+  "tx_index": 75,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "AZTEC",
+   "ZK",
+   "WETH",
+   "AZTEC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa27ec0006e59f245217ff08cd52a7e8b169e62d2",
+   "0x66a5cfb2e9c529f14fe6364ad1075df3a649c0a5",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa27ec0006e59f245217ff08cd52a7e8b169e62d2",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   5
+  ],
+  "path_pools": [
+   "0xce2899b16743cfd5a954d8122d5e07f410305b1aebee39fd73d9f3b9ebf10c2f",
+   "0x5d30decfad1e415a9bc681f3e40b52534b937c772712b3163dc6a88cbb78c62e",
+   "0x3e3cedee45c20a9c7fbad2f06589deeae3a71a0ec39cc2fd1c93aed9cec0c20b",
+   "0xce2899b16743cfd5a954d8122d5e07f410305b1aebee39fd73d9f3b9ebf10c2f",
+   "0x7ac8ce0e1e6a672cc68a0d652faa10b798a3c475a5d06f3b7660a1d9ad9cd0b1"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v4",
+   "uniswap_v4",
+   "uniswap_v4",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   625,
+   30970,
+   10990,
+   625,
+   30970
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 4.3967012748737e-05,
+  "gross_profit_eth": 4.3967012748737e-05,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 4.3967012748737e-05,
+  "priority_fee_eth": 2.283408391372e-06,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 2.283408391372e-06,
+  "base_fee_eth": 4.1563424789629e-05,
+  "fee_recipient": "0xdadb0d80178819f2319190d340ce9a924f783711",
+  "tx_from": "0x979159f671779a9be573c8a1217ddbe9990e24f9",
+  "tx_to": "0xfb2a0400fea98b5efcdf3d8e80b78e726dd48742",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0x6118c6e539847412de051b74d529b6f38f7a98909e569da9377f1d46a4bbf4bf",
+  "etherscan": "https://etherscan.io/tx/0x6118c6e539847412de051b74d529b6f38f7a98909e569da9377f1d46a4bbf4bf",
+  "block_number": 26592461,
+  "tx_index": 18,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "USDT",
+   "USDC",
+   "STRN",
+   "USDT"
+  ],
+  "path_tokens": [
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x72934cd27c70f69c55371ee5c744b27a758882e2",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x0fb0e40cec3bb23e13abc585958a93c796fbea56955e19a23727a716a0423239",
+   "0xe17c0dbb49ee05024d2b077b166dc7b4b3a3b7b35f783ae74d3d24f7d19073a0",
+   "0xcfbc6172ed9fd4f5decae0bd278e8e8f251674a686dd03011a0f0dbb49b1bba2"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v4",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   9,
+   15985,
+   25000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+  "start_symbol": "USDT",
+  "gross_profit_start_units": 1.358767,
+  "gross_profit_eth": 0.0009478986129717325,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 1.358767,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 0.00086844023867608,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.00086844023867608,
+  "base_fee_eth": 2.5927660278288e-05,
+  "fee_recipient": "0xdadb0d80178819f2319190d340ce9a924f783711",
+  "tx_from": "0x43d2853488262c31851701741693f4d0f7974467",
+  "tx_to": "0x05208eb95846a6c32f4e9e89a137ee5317f3e52c",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0x06bae8852a04cdbe561fbf3e5d74b869dc256480d14d45723e5e789a0824bfa4",
+  "etherscan": "https://etherscan.io/tx/0x06bae8852a04cdbe561fbf3e5d74b869dc256480d14d45723e5e789a0824bfa4",
+  "block_number": 26584042,
+  "tx_index": 333,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "GROVE",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xb30fe1cf884b48a22a50d22a9282004f2c5e9406",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0xb8d08d4862f756816fcc15b2cabf285c3517bcac015d63291c43944a06bab9fd",
+   "0x0196d365448c076bec48dbf99a5575c1f081ae89a23de1fdaee1d5934c0b9699",
+   "0x21c67e77068de97969ba93d4aab21826d33ca12bb9f565d8496e8fda8a82ca27"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v4",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   20976,
+   3499,
+   625
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.000125682622999411,
+  "gross_profit_eth": 0.000125682622999411,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.000125682622999411,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 6.3613473335266e-05,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 6.3613473335266e-05,
+  "base_fee_eth": 5.3517542528376e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0xf999599ef3837f0005c20e97a95988aec97a39ae",
+  "tx_to": "0xfbe0b30d3653626b2d38c4c295d70cd4207020fb",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0x23d557ecb187050307d3d96273f19b84c11cd27a11857442ff721bc34e4921ba",
+  "etherscan": "https://etherscan.io/tx/0x23d557ecb187050307d3d96273f19b84c11cd27a11857442ff721bc34e4921ba",
+  "block_number": 26609002,
+  "tx_index": 388,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "AAVE",
+   "rust",
+   "XYO",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+   "0x473bcd6ee71d2ca1d18f8e74cdf75beb4999fa7e",
+   "0x55296f69f40ea6d20e478533c15a6b08b654e758",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   5
+  ],
+  "path_pools": [
+   "0x4674abc5796e1334b5075326b39b748bee9eaa34",
+   "0x875a24752da0b9427bba0ef63ae9628257cefb8d1ef6015b8f71fedf41099aa8",
+   "0x56b7f264e1624387db7cdd4a55d856227d2bd97c22eea37557829323453af55d",
+   "0x0ca043e1da20e2d27197b9a12087517505adda35a11f7584d0c2d73d2e0b92ed",
+   "0x04e204766715b3364deac604ad885986049447c23622d8cf3e583c246d14a719"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v4",
+   "uniswap_v4",
+   "uniswap_v4",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   500,
+   3499,
+   10990,
+   3499,
+   750
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 4.5831959884203e-05,
+  "gross_profit_eth": 4.5831959884203e-05,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 4.5188116253204e-05,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 1.5863069754695e-05,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 1.5863069754695e-05,
+  "base_fee_eth": 2.8011392726155e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x49fbfaddd53f28b6bfa40cd7547a30ca9b5bb96c",
+  "tx_to": "0x0c8c5891a41078cef36970932d5c05dc1de7288b",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0x064ab995fe581803f3bb359e02499cc94b384aabc8053ad40331b6af9dd78b70",
+  "etherscan": "https://etherscan.io/tx/0x064ab995fe581803f3bb359e02499cc94b384aabc8053ad40331b6af9dd78b70",
+  "block_number": 26577875,
+  "tx_index": 12,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "LCX",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x8cd41041505885ef0ad3858181d66f17be8aae7e",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x552371ab438c8f35810d2d4206fd72dc23bb544a",
+   "0xcd16bd897f5c29bbc9e356f4a6bd682b20d97c19d962fbd0cb0ecdfc344c2068"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   10000,
+   10990
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.002769016540537965,
+  "gross_profit_eth": 0.002769016540537965,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.002769016540537965,
+  "priority_fee_eth": 0.002594580818569717,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.002594580818569717,
+  "base_fee_eth": 3.9251538122107e-05,
+  "fee_recipient": "0xdadb0d80178819f2319190d340ce9a924f783711",
+  "tx_from": "0xb15ceba30391da83c6103ae728fe165220cb81f9",
+  "tx_to": "0xfb4c9d4bc1a43905393ee204ed28a1322f71c51c",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0xb52044baff6dd65de196b22df78c060b260fc55fb62593705771dd1da616ab13",
+  "etherscan": "https://etherscan.io/tx/0xb52044baff6dd65de196b22df78c060b260fc55fb62593705771dd1da616ab13",
+  "block_number": 26594282,
+  "tx_index": 204,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "RNDR",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x6de037ef9ad2725eb40118bb1702ebb27e4aeb24",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x1236f02e961b4f153d3e0a384a7d884f9e4d0d2ebbfa0291f493a887daa50bd4",
+   "0xc0a6bb3d31bb63033176edba7c48542d6b4e406d"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v2"
+  ],
+  "fees_ppm": [
+   3499,
+   3000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.000212637106301548,
+  "gross_profit_eth": 0.000212637106301548,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.000212637106301548,
+  "priority_fee_eth": 1.1083453653e-07,
+  "coinbase_eth": 3.5008492365893e-05,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 3.5119326902423e-05,
+  "base_fee_eth": 0.00015630843608394,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x6a5db0521103b6bbf1c0876cced3df19e61ef190",
+  "tx_to": "0xae9a742713d9da2655c9f27279d8ba3d7e17deac",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0x6bc36edf317e1bdfcd1f5a89ce551035a1f057f5192bf5e65f3a471e6cfcda07",
+  "etherscan": "https://etherscan.io/tx/0x6bc36edf317e1bdfcd1f5a89ce551035a1f057f5192bf5e65f3a471e6cfcda07",
+  "block_number": 26605818,
+  "tx_index": 192,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "USDC",
+   "BOLD",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x6440f144b7e50d6a8439336510312d2f54beb01d",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+   "0x1e4dbb639ebbf725fd243a6190df5440ee38740e",
+   "0x695a5fbc047543cd09e00cbfe239becc9bfbffd41f6ac4b6f1a36caf4829d75e"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v3",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   100,
+   500,
+   3499
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 3.175034636399e-05,
+  "gross_profit_eth": 3.175034636399e-05,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 3.175034636399e-05,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 1.854383984743e-06,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 1.854383984743e-06,
+  "base_fee_eth": 2.8486036119646e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x684363c0b99acf30ec5481e8fc1c15b0fb5e0000",
+  "tx_to": "0x402b636cb31211eb07f9df79add0fb4ebabf4f77",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0xccbea1aeeae72057b7cc9f8d0a44c621640efdce93a7d9af3539bb81b4cdea19",
+  "etherscan": "https://etherscan.io/tx/0xccbea1aeeae72057b7cc9f8d0a44c621640efdce93a7d9af3539bb81b4cdea19",
+  "block_number": 26589869,
+  "tx_index": 122,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+   "0x98316e8405502774a5d0a0761276b5d26505a8195c1905169864008d5e7a3eea"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   3000,
+   600
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.000298372198358795,
+  "gross_profit_eth": 0.000298372198358795,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.000298372198358795,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 0.000263432910860827,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.000263432910860827,
+  "base_fee_eth": 1.9380594739905e-05,
+  "fee_recipient": "0x7122182f93c5a15f8a578874fc326ffaf26a7dde",
+  "tx_from": "0x2d64658d15cb0238b16f4ecab5768427c0afa9cf",
+  "tx_to": "0x05208eb95846a6c32f4e9e89a137ee5317f3e52c",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0x5b2408564423c733c7cafa11426e6e965ef6d3695a61085e55bc7d1f87b4cff5",
+  "etherscan": "https://etherscan.io/tx/0x5b2408564423c733c7cafa11426e6e965ef6d3695a61085e55bc7d1f87b4cff5",
+  "block_number": 26608243,
+  "tx_index": 178,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "ASTEROID",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xf280b16ef293d8e534e370794ef26bf312694126",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x76a411f14a704099ba476ce8dffc288a53295218",
+   "0x0e55db2d5e07cc6b067f352ba35a6beafb33c282"
+  ],
+  "venues": [
+   "uniswap_v2",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   3000,
+   3000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.000401997204768262,
+  "gross_profit_eth": 0.000401997204768262,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.000401997204768262,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 0.000105512825467634,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.000105512825467634,
+  "base_fee_eth": 0.000272232144440776,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0xcda088eac6e1d37cb78a53e4fd4170b0c5526754",
+  "tx_to": "0xfbe0b30d3653626b2d38c4c295d70cd4207020fb",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0xbf2edbd727c6445be85ad375ac869dff6be50602dbfc23bb0e3ff221fa4da14e",
+  "etherscan": "https://etherscan.io/tx/0xbf2edbd727c6445be85ad375ac869dff6be50602dbfc23bb0e3ff221fa4da14e",
+  "block_number": 26574659,
+  "tx_index": 188,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "WBTC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x8bf57a4df3eb6d8afbb62eabd0edec56c2f6c0b6f774a055f82f9eb75d1062fc",
+   "0xe6ff8b9a37b0fab776134636d9981aa778c4e718"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   375,
+   100
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.000230780013559229,
+  "gross_profit_eth": 0.000230780013559229,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.000230780013559229,
+  "priority_fee_eth": 2.6209728384e-07,
+  "coinbase_eth": 0.000164905867780848,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.000165167965064688,
+  "base_fee_eth": 4.54838625312e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0xc815c7b643a278a2829cf657d6622e61c3747554",
+  "tx_to": "0x8732653ca5a21f4ebf2621f0bd22f5b0e1035549",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0xcfda49fefb54f1358e96ae73a9d4ffda9ccbdaefbc9cbce1cadde13eed7e5219",
+  "etherscan": "https://etherscan.io/tx/0xcfda49fefb54f1358e96ae73a9d4ffda9ccbdaefbc9cbce1cadde13eed7e5219",
+  "block_number": 26597456,
+  "tx_index": 130,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "IDEX",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xb705268213d593b8fd88d3fdeff93aff5cbdcfae",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0xfcfe058efa0be5bccfdd45e2c079997935fe0a64",
+   "0x0648e3395b472be25355079558ea1c44d340844ba623c9d6566d3f40ba15a554",
+   "0x00b9edc1583bf6ef09ff3a09f6c23ecb57fd7d0bb75625717ec81eed181e22d7"
+  ],
+  "venues": [
+   "uniswap_v2",
+   "uniswap_v4",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   3000,
+   880120,
+   125
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 2.857286258841e-05,
+  "gross_profit_eth": 2.857286258841e-05,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 2.857286258841e-05,
+  "priority_fee_eth": 1.011078662685e-06,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 1.011078662685e-06,
+  "base_fee_eth": 2.747104604634e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x0c8c5891a41078cef36970932d5c05dc1de7288b",
+  "tx_to": "0x0c8c5891a41078cef36970932d5c05dc1de7288b",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0x9a6f9d81940a9ed2ffa3cca6bfcad3db84b024857794321b83a5d6b279f26dfe",
+  "etherscan": "https://etherscan.io/tx/0x9a6f9d81940a9ed2ffa3cca6bfcad3db84b024857794321b83a5d6b279f26dfe",
+  "block_number": 26598775,
+  "tx_index": 51,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "WBTC",
+   "JPYC",
+   "USDC",
+   "MEMECOIN",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+   "0xe7c3d8c9a439fede00d2600032d5db0be71c3c29",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x498eba8d81f2f9b144a836570f9b4621b0f11e7c",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   5
+  ],
+  "path_pools": [
+   "0xe6ff8b9a37b0fab776134636d9981aa778c4e718",
+   "0xce3d7ff5d21f41798aecda6c6d0a21a056baa64686c43269ad7871d7449642d5",
+   "0x04607d754b2dca9bca1ce71c118f4382dd6adc38d3a6442e0cfa491db61e289f",
+   "0x39db50c16db7d15bffd691292721104c17c0dfc757d00f6c1ad85d54a957635f",
+   "0xadff5d4f97a4a5c897429f4fc77090d246b5f0e7"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v4",
+   "uniswap_v4",
+   "uniswap_v4",
+   "uniswap_v2"
+  ],
+  "fees_ppm": [
+   100,
+   2899,
+   625,
+   61050,
+   3000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 9.9302778338286e-05,
+  "gross_profit_eth": 9.9302778338286e-05,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 9.9302778338286e-05,
+  "priority_fee_eth": 4.4443452643116e-05,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 4.4443452643116e-05,
+  "base_fee_eth": 5.0876182224954e-05,
+  "fee_recipient": "0xdadb0d80178819f2319190d340ce9a924f783711",
+  "tx_from": "0x979159f671779a9be573c8a1217ddbe9990e24f9",
+  "tx_to": "0xfb2a0400fea98b5efcdf3d8e80b78e726dd48742",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0x2baf0792a889ca40da12b2fa93ee53e0a290ea2ef946df0ad511c475523c3cab",
+  "etherscan": "https://etherscan.io/tx/0x2baf0792a889ca40da12b2fa93ee53e0a290ea2ef946df0ad511c475523c3cab",
+  "block_number": 26619350,
+  "tx_index": 239,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "LOVE",
+   "Mog",
+   "WETH",
+   "uPEG",
+   "Mog",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xb22c05cedbf879a661fcc566b5a759d005cf7b4c",
+   "0xaaee1a9723aadb7afa2810263653a34ba2c21c7a",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x44b28991b167582f18ba0259e0173176ca125505",
+   "0xaaee1a9723aadb7afa2810263653a34ba2c21c7a",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   6
+  ],
+  "path_pools": [
+   "0xdd97fce8441dabf221b330269750b18ba82b0cd6",
+   "0x60501834016454ed78eb414db85f4b2df06bcbea",
+   "0xc2eab7d33d3cb97692ecb231a5d0e4a649cb539d",
+   "0xdc893995d488e5be8ec8ca1db92cbec2a1ab0775",
+   "0x4da1919a73d37c86ab5cd2b306c931f5ce687a23f2d3fb8e32a0303da718de31",
+   "0xc2eab7d33d3cb97692ecb231a5d0e4a649cb539d"
+  ],
+  "venues": [
+   "uniswap_v2",
+   "uniswap_v2",
+   "uniswap_v2",
+   "uniswap_v3",
+   "uniswap_v4",
+   "uniswap_v2"
+  ],
+  "fees_ppm": [
+   3000,
+   3000,
+   3000,
+   10000,
+   9991,
+   3000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 5.0976270456047e-05,
+  "gross_profit_eth": 5.0976270456047e-05,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 5.0976270456047e-05,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 3.116954551062e-06,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 3.116954551062e-06,
+  "base_fee_eth": 2.526113779434e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x56e29a4fd7e3bc65e5d5d28044c4899cf7250787",
+  "tx_to": "0x5cf6ed8d3716b575973f3279a26a224a0e2ae26f",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0x7b6cbe66f93e2509bb7565934691878ff801545979497af5ccaa469940eee679",
+  "etherscan": "https://etherscan.io/tx/0x7b6cbe66f93e2509bb7565934691878ff801545979497af5ccaa469940eee679",
+  "block_number": 26596711,
+  "tx_index": 170,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "USDC",
+   "cirBTC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x98316e8405502774a5d0a0761276b5d26505a8195c1905169864008d5e7a3eea",
+   "0x09c5f9b273de8d41e5dce0867ca67e78c92a3a32",
+   "0xe12959c09e80f3228c52c517cf70ea6eb13d5e10"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   118,
+   100,
+   100
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 4.7011372717619e-05,
+  "gross_profit_eth": 4.7011372717619e-05,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 4.7011372717619e-05,
+  "priority_fee_eth": 4.42491e-08,
+  "coinbase_eth": 4.915862490009e-06,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 4.960111590009e-06,
+  "base_fee_eth": 4.2671872394858e-05,
+  "fee_recipient": "0xfb74767c1ce1aada0a0e114441173b57f8c1571b",
+  "tx_from": "0x810000007df0845ecd3b27410b34349e1e22f9a0",
+  "tx_to": "0x0a8accba63f42e743a31f33c44b87be0c83fe230",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_positive",
+  "tx_hash": "0x7342ca55ff3178e0e25fa5eb4edf838adf6b4bb173d90e614372621e49259dc6",
+  "etherscan": "https://etherscan.io/tx/0x7342ca55ff3178e0e25fa5eb4edf838adf6b4bb173d90e614372621e49259dc6",
+  "block_number": 26578403,
+  "tx_index": 280,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "USDT",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
+   "0x0fb0e40cec3bb23e13abc585958a93c796fbea56955e19a23727a716a0423239",
+   "0xe0554a476a092703abdb3ef35c80e0d76d32939f"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v4",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   100,
+   9,
+   100
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.000410069169727331,
+  "gross_profit_eth": 0.000410069169727331,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.000410069169727331,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 0.000255492445846025,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.000255492445846025,
+  "base_fee_eth": 0.000130867844016656,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0xddbe9d8da854624e1538e1f655f97abad28e92c0",
+  "tx_to": "0xddbe9d8da854624e1538e1f655f97abad28e92c0",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "largest",
+  "tx_hash": "0xabffa3338b973a79c425a3505fd788dd60621c07d8566cfe9cd60c7db2713ab2",
+  "etherscan": "https://etherscan.io/tx/0xabffa3338b973a79c425a3505fd788dd60621c07d8566cfe9cd60c7db2713ab2",
+  "block_number": 26575498,
+  "tx_index": 2,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "USDT",
+   "USDC",
+   "WETH",
+   "USDC",
+   "USDT",
+   "WETH",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   8
+  ],
+  "path_pools": [
+   "0x4e68ccd3e89f51c3074ca5072bbac773960dfa36",
+   "0x0fb0e40cec3bb23e13abc585958a93c796fbea56955e19a23727a716a0423239",
+   "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+   "0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc",
+   "0x0fb0e40cec3bb23e13abc585958a93c796fbea56955e19a23727a716a0423239",
+   "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+   "0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc",
+   "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v4",
+   "uniswap_v3",
+   "uniswap_v2",
+   "uniswap_v4",
+   "uniswap_v3",
+   "uniswap_v2",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   3000,
+   9,
+   3000,
+   3000,
+   9,
+   500,
+   3000,
+   3000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 8.327987377109881,
+  "gross_profit_eth": 8.327987377109881,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 7.0787892705434,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 7.078789270543399,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 7.078789270543399,
+  "base_fee_eth": 0.000250525618907382,
+  "fee_recipient": "0xfb74767c1ce1aada0a0e114441173b57f8c1571b",
+  "tx_from": "0xa18fd8b6ff7091b15f9bc1c3876e6529a0f8e7aa",
+  "tx_to": "0xa62ffeb083b390b9e1ee1e8203f2a00556c48728",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "largest",
+  "tx_hash": "0x8e0a5df39e445e08d3c15344c10d3bfc444e2954fb2c39f0dbfe4273dc9ff085",
+  "etherscan": "https://etherscan.io/tx/0x8e0a5df39e445e08d3c15344c10d3bfc444e2954fb2c39f0dbfe4273dc9ff085",
+  "block_number": 26575502,
+  "tx_index": 2,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "USDC",
+   "WETH",
+   "USDT",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   4
+  ],
+  "path_pools": [
+   "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+   "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+   "0x4e68ccd3e89f51c3074ca5072bbac773960dfa36",
+   "0x11b815efb8f581194ae79006d24e0d814b7697f6"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v3",
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   500,
+   3000,
+   3000,
+   500
+  ],
+  "path_complete": false,
+  "uncovered_in": [
+   "0xdac17f958d2ee523a2206206994597c13d831ec7"
+  ],
+  "uncovered_out": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  ],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 6.008605245622795,
+  "gross_profit_eth": 6.008605245622795,
+  "gross_source": "executor_net",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 6.008605245622795,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 5.588027734580429,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 5.588027734580429,
+  "base_fee_eth": 0.000316235653236845,
+  "fee_recipient": "0xfb74767c1ce1aada0a0e114441173b57f8c1571b",
+  "tx_from": "0xa18fd8b6ff7091b15f9bc1c3876e6529a0f8e7aa",
+  "tx_to": "0xa939b017bfebe625f31e8dc09f153ee1529ddc61",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "largest",
+  "tx_hash": "0xe78b9444213f1ae735ba977944324766dc9d18029bf05f301e2b45b5f3e0054a",
+  "etherscan": "https://etherscan.io/tx/0xe78b9444213f1ae735ba977944324766dc9d18029bf05f301e2b45b5f3e0054a",
+  "block_number": 26622140,
+  "tx_index": 148,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "USDT",
+   "USDC",
+   "WETH",
+   "WETH",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   3,
+   2
+  ],
+  "path_pools": [
+   "0x4e68ccd3e89f51c3074ca5072bbac773960dfa36",
+   "0x0fb0e40cec3bb23e13abc585958a93c796fbea56955e19a23727a716a0423239",
+   "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+   "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+   "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v4",
+   "uniswap_v3",
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   3000,
+   9,
+   500,
+   500,
+   3000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 3.5215248757363704,
+  "gross_profit_eth": 3.52152487573637,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 3.5215248757363704,
+  "priority_fee_eth": 4.175608761e-06,
+  "coinbase_eth": 3.507042167311705,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 3.507046342920466,
+  "base_fee_eth": 0.002047895076375,
+  "fee_recipient": "0x15566c4f33a9c279f9d3e1a5bb7589fc5a7158b1",
+  "tx_from": "0x57f10e0ed112d0a9e12d84a157faef49d6b5fa1e",
+  "tx_to": "0xfc8419756abf9c93de70d0f53b6f462b2188b94b",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "largest",
+  "tx_hash": "0x26e561dffbc3ba5b2d9b7aa4e19275085a5de968747ec564617342e4557b9319",
+  "etherscan": "https://etherscan.io/tx/0x26e561dffbc3ba5b2d9b7aa4e19275085a5de968747ec564617342e4557b9319",
+  "block_number": 26575492,
+  "tx_index": 10,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "USDC",
+   "WETH",
+   "USDC"
+  ],
+  "path_tokens": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+   "0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v2"
+  ],
+  "fees_ppm": [
+   3000,
+   3000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 3.3091709339438995,
+  "gross_profit_eth": 3.309170933943899,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 3.209897002112447,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 3.209897002112447,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 3.209897002112447,
+  "base_fee_eth": 3.218473275888e-05,
+  "fee_recipient": "0xfb74767c1ce1aada0a0e114441173b57f8c1571b",
+  "tx_from": "0xa18fd8b6ff7091b15f9bc1c3876e6529a0f8e7aa",
+  "tx_to": "0x503feaf33865d4958becb660ef2a6922dc5df4cc",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "largest",
+  "tx_hash": "0x46decf7fa20c983ff5b5b2ae6de54bd1183e92e18678dff66b2415aa2a0a18b3",
+  "etherscan": "https://etherscan.io/tx/0x46decf7fa20c983ff5b5b2ae6de54bd1183e92e18678dff66b2415aa2a0a18b3",
+  "block_number": 26575516,
+  "tx_index": 191,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "USDC",
+   "USDT",
+   "WETH",
+   "USDC"
+  ],
+  "path_tokens": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x395f91b34aa34a477ce3bc6505639a821b286a62b1a164fc1887fa3a5ef713a5",
+   "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+   "0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v3",
+   "uniswap_v2"
+  ],
+  "fees_ppm": [
+   10,
+   500,
+   3000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 3.1717499233749016,
+  "gross_profit_eth": 3.1717499233749016,
+  "gross_source": "pool_flow",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 2.854323878250171,
+  "priority_fee_eth": 6.25364e-10,
+  "coinbase_eth": 2.8543238782501708,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 2.854323878875535,
+  "base_fee_eth": 0.000250176132771936,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x588228351d6853554251d5ff767751c6c0eb8426",
+  "tx_to": "0xba4c928807450c57e4f5aa18cd507987840847bf",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0x770317584a970405cd5dac134430c51da78bfdccc341ba20a9b76fcde61f07e7",
+  "etherscan": "https://etherscan.io/tx/0x770317584a970405cd5dac134430c51da78bfdccc341ba20a9b76fcde61f07e7",
+  "block_number": 26587177,
+  "tx_index": 221,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "WETH",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+   "0xdce6394339af00981949f5f3baf27e3610c76326a700af57e4b3e3ae4977f78d"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   500,
+   3499
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "start_token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "start_symbol": "USDC",
+  "gross_profit_start_units": 4709.683072,
+  "gross_profit_eth": 3.2634724389031393,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 5.94355e-06,
+  "coinbase_eth": 0.000304154446542342,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.000310097996542342,
+  "base_fee_eth": 0.000263657047096285,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x17c7bfa4183c6f1c9d3d56fe91945c1d8ea5ae54",
+  "tx_to": "0xf3630fd7a49fabfacb2ebb1f0a4d01d68261dd7f",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0xde65c867b1c49f9084a3f212f67fa99f4541d7b89c8f71a01b0491d57134a3ae",
+  "etherscan": "https://etherscan.io/tx/0xde65c867b1c49f9084a3f212f67fa99f4541d7b89c8f71a01b0491d57134a3ae",
+  "block_number": 26606046,
+  "tx_index": 331,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "WETH",
+   "HEX",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x2b591e99afe9f32eaa6214f7b7629768c40eeb39",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x9e0905249ceefffb9605e034b534544684a58be6",
+   "0x55d5c232d921b9eaa6b37b5845e439acd04b4dba"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v2"
+  ],
+  "fees_ppm": [
+   3000,
+   3000
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0x2b591e99afe9f32eaa6214f7b7629768c40eeb39"
+  ],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.005695234170719376,
+  "gross_profit_eth": 0.005695234170719376,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 2.5564013719152e-05,
+  "priority_fee_eth": 3.29027e-07,
+  "coinbase_eth": 4.16428792984e-07,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 7.45455792984e-07,
+  "base_fee_eth": 2.0559069155988e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x27a89c547cffb8e6ac7d213b8bc888d29d5edbc7",
+  "tx_to": "0xd1c6aca7ea7ed44e1873dafa054c28ceb690c7eb",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0x1a3fce535e4d682d4ca8f5803aa9661239155d7783972355e90ea33730be560a",
+  "etherscan": "https://etherscan.io/tx/0x1a3fce535e4d682d4ca8f5803aa9661239155d7783972355e90ea33730be560a",
+  "block_number": 26620299,
+  "tx_index": 93,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "WETH",
+   "PIKA",
+   "USDT",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa9d54f37ebb99f83b603cc95fc1a5f3907aaccfd",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x404eca5bde66219346c0334b89c7dcb5d9314196",
+   "0xe545e099b4a71f7181965a385709bc0d97d2d0fc",
+   "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   100,
+   100,
+   100
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xdac17f958d2ee523a2206206994597c13d831ec7"
+  ],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.006636624992434257,
+  "gross_profit_eth": 0.006636624992434257,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 2.5246352992318e-05,
+  "priority_fee_eth": 3.3602658334e-06,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 3.3602658334e-06,
+  "base_fee_eth": 2.166113191776e-05,
+  "fee_recipient": "0xdadb0d80178819f2319190d340ce9a924f783711",
+  "tx_from": "0x33639d78302fc5033b30cc86a5e01d24d794a19b",
+  "tx_to": "0x0c8c5891a41078cef36970932d5c05dc1de7288b",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0x342786b3c6d63daac608b560dd3913fef7c7556296cc9eba446d8c37eb5dc7c3",
+  "etherscan": "https://etherscan.io/tx/0x342786b3c6d63daac608b560dd3913fef7c7556296cc9eba446d8c37eb5dc7c3",
+  "block_number": 26620567,
+  "tx_index": 135,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "Mog",
+   "WETH",
+   "Mog"
+  ],
+  "path_tokens": [
+   "0xaaee1a9723aadb7afa2810263653a34ba2c21c7a",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xaaee1a9723aadb7afa2810263653a34ba2c21c7a"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x7832310cd0de39c4ce0a635f34d9a4b5b47fd434",
+   "0xc2eab7d33d3cb97692ecb231a5d0e4a649cb539d"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v2"
+  ],
+  "fees_ppm": [
+   10000,
+   3000
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "start_token": "0xaaee1a9723aadb7afa2810263653a34ba2c21c7a",
+  "start_symbol": "Mog",
+  "gross_profit_start_units": 18571480.509065676,
+  "gross_profit_eth": 0.0006605613701618485,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 3.71250781478e-07,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 3.71250781478e-07,
+  "base_fee_eth": 2.3457910265334e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x33639d78302fc5033b30cc86a5e01d24d794a19b",
+  "tx_to": "0x0c8c5891a41078cef36970932d5c05dc1de7288b",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0x542bf5639badccf4378af375391561b14da42b7efa0c5dd8e9813bf5f4d18bd6",
+  "etherscan": "https://etherscan.io/tx/0x542bf5639badccf4378af375391561b14da42b7efa0c5dd8e9813bf5f4d18bd6",
+  "block_number": 26615611,
+  "tx_index": 84,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "USDT",
+   "FUN",
+   "WETH",
+   "USDT"
+  ],
+  "path_tokens": [
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0x419d0d8bdd9af5e606ae2232ed285aff190e711b",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x747ba49077e00554e47f76dd716006ec3aa6786db984141eac9c8f6c843b624a",
+   "0xda827fe99adb2643d80fd30f750b8b96321d7726",
+   "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   125,
+   3000,
+   100
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "start_token": "0x419d0d8bdd9af5e606ae2232ed285aff190e711b",
+  "start_symbol": "FUN",
+  "gross_profit_start_units": 8539.2374381,
+  "gross_profit_eth": 0.013270891140459437,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 6.715289061504e-06,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 6.715289061504e-06,
+  "base_fee_eth": 2.0487518626338e-05,
+  "fee_recipient": "0x396343362be2a4da1ce0c1c210945346fb82aa49",
+  "tx_from": "0x698530667d371db0cb513b7aa606a4a2a88b5a29",
+  "tx_to": "0x0c8c5891a41078cef36970932d5c05dc1de7288b",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0x503ef6d42962c6f2cabfcc9a2b2fcabe60c976d1e4124587a02bda1b05c271e2",
+  "etherscan": "https://etherscan.io/tx/0x503ef6d42962c6f2cabfcc9a2b2fcabe60c976d1e4124587a02bda1b05c271e2",
+  "block_number": 26584046,
+  "tx_index": 253,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "WETH",
+   "USDC",
+   "USDT",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+   "0xd49b419ced7700b88756e5c576f7a6fc165d8b4b140970ec4e6f468784c8385c",
+   "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v4",
+   "uniswap_v2"
+  ],
+  "fees_ppm": [
+   100,
+   44,
+   3000
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "start_token": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+  "start_symbol": "USDT",
+  "gross_profit_start_units": 490.234847,
+  "gross_profit_eth": 0.34085494522872994,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 490.234847,
+  "priority_fee_eth": 3.60153e-07,
+  "coinbase_eth": 4.52827723387e-07,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 8.12980723387e-07,
+  "base_fee_eth": 7.1023321208376e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x000000000121d39fc0e48f7aa4fa1fbb819c377c",
+  "tx_to": "0xfd4f5a7b79459bf34aec395fdb3608a7aaedd9aa",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0xbeb2823d7cbe65fab8e679e357955c9703646049e20e29320643523049896424",
+  "etherscan": "https://etherscan.io/tx/0xbeb2823d7cbe65fab8e679e357955c9703646049e20e29320643523049896424",
+  "block_number": 26607431,
+  "tx_index": 286,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "WETH",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0xe74394bc421835aa4d15dadbae183f7263f890ca7e8c0e35dd57709adfd660db",
+   "0xe0554a476a092703abdb3ef35c80e0d76d32939f"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   490,
+   100
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  ],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.06313842687335725,
+  "gross_profit_eth": 0.06313842687335725,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.000184668548112022,
+  "priority_fee_eth": 3.85558e-06,
+  "coinbase_eth": 0.000120787229433698,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.000124642809433698,
+  "base_fee_eth": 4.7799251543644e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x63c8ea849e7a6f8c8c0d29466d1983a47c669e87",
+  "tx_to": "0xf873dfcd185ef7dde4ad853e22ac6c8f3275f0f3",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0x8e4972e4829ff79d629498e453bffc24688412bddcd3c0653ecb47c69d60682b",
+  "etherscan": "https://etherscan.io/tx/0x8e4972e4829ff79d629498e453bffc24688412bddcd3c0653ecb47c69d60682b",
+  "block_number": 26584579,
+  "tx_index": 281,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "USDT",
+   "sil",
+   "AAVE",
+   "WETH",
+   "USDT"
+  ],
+  "path_tokens": [
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xbcda9e0658f4eecf56a0bd099e6dbc0c91f6a8c2",
+   "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7"
+  ],
+  "path_cycles": [
+   4
+  ],
+  "path_pools": [
+   "0xaa3d98e1ba725fdc1bd94c818d5bc3968ad73b63",
+   "0x6c2134dc2ed7e086be2ab6c12916f66c3704b137",
+   "0x4674abc5796e1334b5075326b39b748bee9eaa34",
+   "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b"
+  ],
+  "venues": [
+   "sushiswap_v2",
+   "sushiswap_v2",
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   3000,
+   3000,
+   500,
+   100
+  ],
+  "path_complete": false,
+  "uncovered_in": [
+   "0xbcda9e0658f4eecf56a0bd099e6dbc0c91f6a8c2"
+  ],
+  "uncovered_out": [
+   "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
+  ],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 8.5128723343456e-05,
+  "gross_profit_eth": 8.5128723343456e-05,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 8.5128723343456e-05,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 1.6154394261321e-05,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 1.6154394261321e-05,
+  "base_fee_eth": 6.739828845525e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x1d042c727d3f0b228a7438378e531773d1d8e353",
+  "tx_to": "0xb4ef300b1139d1dc313b29d2f19970b10a63bfc8",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0x373092019dfac24bc3fd97318c2b638e01e08e292a6711ba5d593912afdb530d",
+  "etherscan": "https://etherscan.io/tx/0x373092019dfac24bc3fd97318c2b638e01e08e292a6711ba5d593912afdb530d",
+  "block_number": 26589365,
+  "tx_index": 49,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "WETH",
+   "DAI",
+   "USDT",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x6b175474e89094c44da98b954eedeac495271d0f",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x042a5b2c816d473338d6d1fff7d4e2f74a4bf6d9517e74538f3778d0693aef69",
+   "0xf6e8088529094bc485561fa2a03e3d19c9a60f5d99a997e8fe16ab4ca2db277a",
+   "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v4",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   3499,
+   86,
+   100
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0x6b175474e89094c44da98b954eedeac495271d0f"
+  ],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.026464117298575927,
+  "gross_profit_eth": 0.026464117298575927,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 8.7857001492303e-05,
+  "priority_fee_eth": 1.2231616900188e-05,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 1.2231616900188e-05,
+  "base_fee_eth": 7.4806531284534e-05,
+  "fee_recipient": "0x396343362be2a4da1ce0c1c210945346fb82aa49",
+  "tx_from": "0x49fbfaddd53f28b6bfa40cd7547a30ca9b5bb96c",
+  "tx_to": "0x0c8c5891a41078cef36970932d5c05dc1de7288b",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0x4632abaf007059566b43692c258c9c737e958293e1dd60e21bd555727ea7a023",
+  "etherscan": "https://etherscan.io/tx/0x4632abaf007059566b43692c258c9c737e958293e1dd60e21bd555727ea7a023",
+  "block_number": 26596017,
+  "tx_index": 127,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "WETH",
+   "USDC",
+   "USDT",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+   "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+   "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   100,
+   100,
+   100
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "start_token": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+  "start_symbol": "USDT",
+  "gross_profit_start_units": 1000.0,
+  "gross_profit_eth": 0.6605563019718647,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 3.6488199713664e-05,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 3.6488199713664e-05,
+  "base_fee_eth": 0.000106134685311984,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0xaf253f39c0cb465c1b00d51b3a197dfc4c4ecdba",
+  "tx_to": "0x2f64ff8c5f2d2deeaf84b0a61208eadb07c2de72",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0x8e66d34f2bbd3d86a55d4d132f573290eadddedacd1421cc58d3db7ac8e4c270",
+  "etherscan": "https://etherscan.io/tx/0x8e66d34f2bbd3d86a55d4d132f573290eadddedacd1421cc58d3db7ac8e4c270",
+  "block_number": 26615361,
+  "tx_index": 196,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "WETH",
+   "USDT",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x2287a9620adcbf6250dc71be9ee9b2d3a1ec85a464fc6f5c06669e8d07b61bba",
+   "0x11b815efb8f581194ae79006d24e0d814b7697f6"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   125,
+   500
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xdac17f958d2ee523a2206206994597c13d831ec7"
+  ],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.018118161853272925,
+  "gross_profit_eth": 0.018118161853272925,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 6.0565412920463e-05,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 1.6777756200714e-05,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 1.6777756200714e-05,
+  "base_fee_eth": 4.1072924633818e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0xa1b16a8ccd82907c4fcf796541914310d0da5aab",
+  "tx_to": "0xa53653d06fa654f94e0954be5c0786749b411d6f",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0xb0b0579c58eeab55baef1dfbf8d5ae3b54fa6449f4c8adb669ca86aeb1fb733c",
+  "etherscan": "https://etherscan.io/tx/0xb0b0579c58eeab55baef1dfbf8d5ae3b54fa6449f4c8adb669ca86aeb1fb733c",
+  "block_number": 26592700,
+  "tx_index": 192,
+  "classification": "cycle_loss",
+  "path_symbols": [
+   "WETH",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+   "0x21c67e77068de97969ba93d4aab21826d33ca12bb9f565d8496e8fda8a82ca27"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   100,
+   625
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": -0.000891971326156235,
+  "gross_profit_eth": -0.000891971326156235,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 2.9613783061453e-05,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 2.9613783061453e-05,
+  "base_fee_eth": 0.00017370017747461,
+  "fee_recipient": "0x85c2e985a4fb5c3ff25ee27ee424abd851e4cb33",
+  "tx_from": "0x48317c8a6565a865b3d6063becb110536a89cf2c",
+  "tx_to": "0x0dc6672a7edcc724310e5707c2094d70a6993eaf",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0x5aa8f741dbc27de15cd99d3be8708a4325b664f4342630243b839e0c4a3cb03d",
+  "etherscan": "https://etherscan.io/tx/0x5aa8f741dbc27de15cd99d3be8708a4325b664f4342630243b839e0c4a3cb03d",
+  "block_number": 26597934,
+  "tx_index": 42,
+  "classification": "cycle_loss",
+  "path_symbols": [
+   "NEUY",
+   "WETH",
+   "WBTC",
+   "NEUY"
+  ],
+  "path_tokens": [
+   "0xa80505c408c4defd9522981cd77e026f5a49fe63",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+   "0xa80505c408c4defd9522981cd77e026f5a49fe63"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0xa3ad7059a17a3624c00911c4ccca285f93943e05",
+   "0xe6ff8b9a37b0fab776134636d9981aa778c4e718",
+   "0x10058752ea46415d271d520c898a62dc39783731"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   10000,
+   100,
+   10000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xa80505c408c4defd9522981cd77e026f5a49fe63",
+  "start_symbol": "NEUY",
+  "gross_profit_start_units": -15.102358461071262,
+  "gross_profit_eth": -0.00014207721980215085,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": -15.102358461071262,
+  "priority_fee_eth": 7.0309e-06,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 7.0309e-06,
+  "base_fee_eth": 1.7708643177964e-05,
+  "fee_recipient": "0x396343362be2a4da1ce0c1c210945346fb82aa49",
+  "tx_from": "0xd8fed2b1a5f6246187d7f91ab02a9fe22c2f96ca",
+  "tx_to": "0xec64ce61e11d5ac622cbd8e05bce3661a7528fd1",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0x5145350980c0e66edb85d917db49e48b43d959464d3e142aa47de4da211cdeb1",
+  "etherscan": "https://etherscan.io/tx/0x5145350980c0e66edb85d917db49e48b43d959464d3e142aa47de4da211cdeb1",
+  "block_number": 26583965,
+  "tx_index": 3,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "USDC",
+   "cirBTC",
+   "WETH",
+   "USDC"
+  ],
+  "path_tokens": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x09c5f9b273de8d41e5dce0867ca67e78c92a3a32",
+   "0xe12959c09e80f3228c52c517cf70ea6eb13d5e10",
+   "0xe0554a476a092703abdb3ef35c80e0d76d32939f"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   100,
+   100,
+   100
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "start_token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "start_symbol": "USDC",
+  "gross_profit_start_units": 50.934498,
+  "gross_profit_eth": 0.03545948120625709,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 0.000133010153971026,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.000133010153971026,
+  "base_fee_eth": 8.2987137537426e-05,
+  "fee_recipient": "0x396343362be2a4da1ce0c1c210945346fb82aa49",
+  "tx_from": "0x3a62e02518b2527928b41556dfa735b6059cac2d",
+  "tx_to": "0x0c8c5891a41078cef36970932d5c05dc1de7288b",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0xbfed1896f116a771cfdb2e6a15708e26dfde3d58b384bf5782b6ea6545c9014d",
+  "etherscan": "https://etherscan.io/tx/0xbfed1896f116a771cfdb2e6a15708e26dfde3d58b384bf5782b6ea6545c9014d",
+  "block_number": 26598750,
+  "tx_index": 142,
+  "classification": "cycle_profit_elsewhere",
+  "path_symbols": [
+   "WETH",
+   "Okinami",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x1c4853ec0d55e420002c5efabc7ed8e0ba7a4121",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0xbfba6254831605a6bfa1d6df1e4b85a22c5061a9",
+   "0x5ad7452ceafdaeb0936507d5bb5890964ef56bd3",
+   "0xe0554a476a092703abdb3ef35c80e0d76d32939f"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v2",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   3000,
+   3000,
+   100
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 4.0857235357697e-05,
+  "gross_profit_eth": 4.0857235357697e-05,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": -5.4468065340612934,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.0,
+  "base_fee_eth": 0.000129292398704912,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0xae2fc483527b8ef99eb5d9b44875f005ba1fae13",
+  "tx_to": "0x1f2f10d1c40777ae1da742455c65828ff36df387",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0x557c20df6fc53eafdd91844db00a4c915f3eb8a58c6495233de4cab5526dc2ba",
+  "etherscan": "https://etherscan.io/tx/0x557c20df6fc53eafdd91844db00a4c915f3eb8a58c6495233de4cab5526dc2ba",
+  "block_number": 26620644,
+  "tx_index": 166,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "WETH",
+   "GT",
+   "USDT",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xe66747a101bff2dba3697199dcce5b743b454759",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0xb12643978de23ea2343ad4421d48b5eafb15aacf45919d218f7f99768ea30258",
+   "0x39709ce7a59cbfa4602ba6b5ae8316fcbe7d75513883a46222b26910a5fb68c8",
+   "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v4",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   2899,
+   2899,
+   100
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xdac17f958d2ee523a2206206994597c13d831ec7"
+  ],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.006589200180704387,
+  "gross_profit_eth": 0.006589200180704387,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 2.2873624687251e-05,
+  "priority_fee_eth": 9.69608052919e-07,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 9.69608052919e-07,
+  "base_fee_eth": 2.1839105561138e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x76da34b4a774b87a8d53c641ed491742bf74eb49",
+  "tx_to": "0x0c8c5891a41078cef36970932d5c05dc1de7288b",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0xecc0a638e49aef35cc8763f9c060f7457e99a9ba0f191edf5b1b2dc78c7b4a6c",
+  "etherscan": "https://etherscan.io/tx/0xecc0a638e49aef35cc8763f9c060f7457e99a9ba0f191edf5b1b2dc78c7b4a6c",
+  "block_number": 26574995,
+  "tx_index": 247,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "WETH",
+   "cirBTC",
+   "USDC",
+   "USDT",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   4
+  ],
+  "path_pools": [
+   "0xe12959c09e80f3228c52c517cf70ea6eb13d5e10",
+   "0x09c5f9b273de8d41e5dce0867ca67e78c92a3a32",
+   "0x2b21c65d9a7dc6926ee330a1c6e5a8037fd81774f3dc066536f800128e39f634",
+   "0x11b815efb8f581194ae79006d24e0d814b7697f6"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v3",
+   "uniswap_v4",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   100,
+   100,
+   15,
+   500
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "start_token": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+  "start_symbol": "USDT",
+  "gross_profit_start_units": 105.137702,
+  "gross_profit_eth": 0.07320571929825277,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 0.000153606244095802,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.000153606244095802,
+  "base_fee_eth": 9.4927940707265e-05,
+  "fee_recipient": "0x15566c4f33a9c279f9d3e1a5bb7589fc5a7158b1",
+  "tx_from": "0x4b05103e9e88d9de307b6b62d0ea04326846fa0c",
+  "tx_to": "0xd5032f5ea88cf8b74266ce9419abc841cc4c9660",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0x371beca98fa83cf7ce90df34470e8e684e2448011ba353d2fad08a9ac2467e74",
+  "etherscan": "https://etherscan.io/tx/0x371beca98fa83cf7ce90df34470e8e684e2448011ba353d2fad08a9ac2467e74",
+  "block_number": 26606191,
+  "tx_index": 334,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "WETH",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x00b9edc1583bf6ef09ff3a09f6c23ecb57fd7d0bb75625717ec81eed181e22d7",
+   "0x04e204766715b3364deac604ad885986049447c23622d8cf3e583c246d14a719"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   125,
+   750
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "start_token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "start_symbol": "USDC",
+  "gross_profit_start_units": 32.737561,
+  "gross_profit_eth": 0.022562858075601797,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 1.0085912412606e-05,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 1.0085912412606e-05,
+  "base_fee_eth": 2.1120273966616e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x71d78e45522084cbd72ce2aec89f890e5338d6fb",
+  "tx_to": "0x0c8c5891a41078cef36970932d5c05dc1de7288b",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0xfbac7fbfbbecff6612bfeaa5ea11242e17dd570968dfaa550f1c2ac62fd01cad",
+  "etherscan": "https://etherscan.io/tx/0xfbac7fbfbbecff6612bfeaa5ea11242e17dd570968dfaa550f1c2ac62fd01cad",
+  "block_number": 26583282,
+  "tx_index": 153,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "WETH",
+   "CELL",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x26c8afbbfe1ebaca03c2bb082e69d0476bffe099",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x9c4cc862f51b1ba90485de3502aa058ca4331f32",
+   "0xe6a2eca14d2b1b0a82dd9a407488004939fb5aad"
+  ],
+  "venues": [
+   "uniswap_v2",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   3000,
+   3000
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "start_token": "0x26c8afbbfe1ebaca03c2bb082e69d0476bffe099",
+  "start_symbol": "CELL",
+  "gross_profit_start_units": 492.5212838232693,
+  "gross_profit_eth": 0.03615876332260983,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 4.7714434389537e-05,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 4.7714434389537e-05,
+  "base_fee_eth": 6.764944167135e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0xe3d5e8d77dc4031013e6fa53c26164555dc273ad",
+  "tx_to": "0x6338afee3ff32599bff2ce3d8b7604bd6d6a41a7",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "random_near_miss",
+  "tx_hash": "0xff0edfe02f12bf827d082f38cea37b5c744485367368c518c6861d6ab77a545f",
+  "etherscan": "https://etherscan.io/tx/0xff0edfe02f12bf827d082f38cea37b5c744485367368c518c6861d6ab77a545f",
+  "block_number": 26624114,
+  "tx_index": 166,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "WETH",
+   "DAI",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x6b175474e89094c44da98b954eedeac495271d0f",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0xc2e9f25be6257c210d7adf0d4cd6e3e881ba25f8",
+   "0x60594a405d53811d3bc4766596efd80fd545a270"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   3000,
+   500
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "start_token": "0x6b175474e89094c44da98b954eedeac495271d0f",
+  "start_symbol": "DAI",
+  "gross_profit_start_units": 15593.96922435457,
+  "gross_profit_eth": 10.542764008436155,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.9901192898197381,
+  "priority_fee_eth": 0.1358585781256162,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.1358585781256162,
+  "base_fee_eth": 2.735842109e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x3ee92cd00993a4488ae153ab41ac7947cbcbc1de",
+  "tx_to": "0x410144dec85bb1929057829d54fb3b8d3f0ea4a3",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "largest_near_miss",
+  "tx_hash": "0xa4461d7e6f5356c1da8d0aa4114df29697cfb15f3fcddc6b02ba2508df4d7283",
+  "etherscan": "https://etherscan.io/tx/0xa4461d7e6f5356c1da8d0aa4114df29697cfb15f3fcddc6b02ba2508df4d7283",
+  "block_number": 26611126,
+  "tx_index": 0,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "USDT",
+   "USDC",
+   "USDT"
+  ],
+  "path_tokens": [
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x0fb0e40cec3bb23e13abc585958a93c796fbea56955e19a23727a716a0423239",
+   "0x2b21c65d9a7dc6926ee330a1c6e5a8037fd81774f3dc066536f800128e39f634"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   9,
+   14
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xdac17f958d2ee523a2206206994597c13d831ec7"
+  ],
+  "start_token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "start_symbol": "USDC",
+  "gross_profit_start_units": 1275741.374984,
+  "gross_profit_eth": 877.5501201912306,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.0,
+  "base_fee_eth": 0.000158393676508964,
+  "fee_recipient": "0xd87f3d6c5624e8b02be13c2c92f8511b88b94d96",
+  "tx_from": "0xdeda0a855d5f29491e13781fddd7ca33a88a1e02",
+  "tx_to": "0xdeda0a855d5f29491e13781fddd7ca33a88a1e02",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "largest_near_miss",
+  "tx_hash": "0x466158239e545ae1a367387ae17b84e60e323d478c19b55e5776e92711d3152e",
+  "etherscan": "https://etherscan.io/tx/0x466158239e545ae1a367387ae17b84e60e323d478c19b55e5776e92711d3152e",
+  "block_number": 26575509,
+  "tx_index": 115,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "WETH",
+   "USDT",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+   "0x2b21c65d9a7dc6926ee330a1c6e5a8037fd81774f3dc066536f800128e39f634",
+   "0xe0554a476a092703abdb3ef35c80e0d76d32939f"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v4",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   500,
+   0,
+   100
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7"
+  ],
+  "start_token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "start_symbol": "USDC",
+  "gross_profit_start_units": 279218.779004,
+  "gross_profit_eth": 187.82295117356185,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 1.1422114689816985,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 1.1422114689816985,
+  "base_fee_eth": 0.00033653618471544,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x654fae4aa229d104cabead47e56703f58b174be4",
+  "tx_to": "0x000000000035b5e5ad9019092c665357240f594e",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "largest_near_miss",
+  "tx_hash": "0xca1ea25aba960a9743b79531d1bf79691e337cc60de97fc7978c1b5c4d571526",
+  "etherscan": "https://etherscan.io/tx/0xca1ea25aba960a9743b79531d1bf79691e337cc60de97fc7978c1b5c4d571526",
+  "block_number": 26613762,
+  "tx_index": 2,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "WETH",
+   "USDT",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+   "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+   "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   500,
+   100,
+   500
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "start_token": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+  "start_symbol": "USDT",
+  "gross_profit_start_units": 230827.152555,
+  "gross_profit_eth": 157.6858737526106,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 0.008391435922922106,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.008391435922922106,
+  "base_fee_eth": 4.8121947286962e-05,
+  "fee_recipient": "0xd87f3d6c5624e8b02be13c2c92f8511b88b94d96",
+  "tx_from": "0xdeda0a855d5f29491e13781fddd7ca33a88a1e02",
+  "tx_to": "0x45e9b04942176a513b22acc1ced75c34d2fd9215",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "largest_near_miss",
+  "tx_hash": "0x5f81bf48c1d6cd3b4ab019d006d9d2ecc9cada7891de18206cdb2e88b66ff6a2",
+  "etherscan": "https://etherscan.io/tx/0x5f81bf48c1d6cd3b4ab019d006d9d2ecc9cada7891de18206cdb2e88b66ff6a2",
+  "block_number": 26581655,
+  "tx_index": 2,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "WETH",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+   "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   100,
+   500
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "start_token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "start_symbol": "USDC",
+  "gross_profit_start_units": 219381.094468,
+  "gross_profit_eth": 150.63955276930537,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 0.06510446846689241,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.06510446846689241,
+  "base_fee_eth": 0.000285150749916384,
+  "fee_recipient": "0xd87f3d6c5624e8b02be13c2c92f8511b88b94d96",
+  "tx_from": "0xc623b0b546bf3031ba88a583a46d5180df8d67c2",
+  "tx_to": "0x45e9b04942176a513b22acc1ced75c34d2fd9215",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "largest_near_miss",
+  "tx_hash": "0x38b9c6f4918310d432fbaf56b32f03feb30048a27f39fe6ac47a9a64f47ba4b8",
+  "etherscan": "https://etherscan.io/tx/0x38b9c6f4918310d432fbaf56b32f03feb30048a27f39fe6ac47a9a64f47ba4b8",
+  "block_number": 26618512,
+  "tx_index": 213,
+  "classification": "cycle_other_token_loss",
+  "path_symbols": [
+   "WETH",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+   "0xe0554a476a092703abdb3ef35c80e0d76d32939f"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   500,
+   100
+  ],
+  "path_complete": false,
+  "uncovered_in": [],
+  "uncovered_out": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "start_token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "start_symbol": "USDC",
+  "gross_profit_start_units": 162314.282152,
+  "gross_profit_eth": 110.37104852396216,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 732.632019,
+  "priority_fee_eth": 0.44642540434031625,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.44642540434031625,
+  "base_fee_eth": 3.9585957622992e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x3ee92cd00993a4488ae153ab41ac7947cbcbc1de",
+  "tx_to": "0x410144dec85bb1929057829d54fb3b8d3f0ea4a3",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "third_party",
+  "tx_hash": "0x3c4f76d0bba90dd9340b9be58392e42f49624110c029d9ca94756434f895a2e9",
+  "etherscan": "https://etherscan.io/tx/0x3c4f76d0bba90dd9340b9be58392e42f49624110c029d9ca94756434f895a2e9",
+  "block_number": 26599085,
+  "tx_index": 120,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "API3",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x0b38210ea11411557c13457d4da7dc6ea731b88a",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0xa8aec03d5cf2824fd984ee249493d6d4d6740e61",
+   "0x495864cad6cf60e97efcd3f14ff8b1f167956ba2"
+  ],
+  "venues": [
+   "sushiswap_v2",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   3000,
+   3000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 5.9136835331651e-05,
+  "gross_profit_eth": 5.9136835331651e-05,
+  "gross_source": "pool_flow",
+  "profit_to": "third_party",
+  "profit_recipient": "0xff68cf639ff5d55b05535b32929c2395c2291fee",
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 3.4573179866544e-05,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 3.4573179866544e-05,
+  "base_fee_eth": 2.0155562142975e-05,
+  "fee_recipient": "0x7122182f93c5a15f8a578874fc326ffaf26a7dde",
+  "tx_from": "0xa51b92760b343239c836fe9343a4e2f05845a798",
+  "tx_to": "0xc9b6be0f7390460168abfeb52731ba4487aa62dc",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "third_party",
+  "tx_hash": "0x7dac1427a355013c83f1219aa1dab3935875c2924e34ffea879f3a9e3ed21984",
+  "etherscan": "https://etherscan.io/tx/0x7dac1427a355013c83f1219aa1dab3935875c2924e34ffea879f3a9e3ed21984",
+  "block_number": 26588692,
+  "tx_index": 171,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "USDC",
+   "USDT",
+   "UNCN",
+   "USDC"
+  ],
+  "path_tokens": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xf12cbb0b9a0bcc6fc6782775f513bee049516ac9",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x8aa4e11cbdf30eedc92100f4c8a31ff748e201d44712cc8c90d189edaa8e4e47",
+   "0x05befa958db531090a5671e9da59fc7e4dc38bb7",
+   "0x8b5c5d009b9ece354a1be6d26995e35e167da196fe7e3fa9f5ef9c2a3eb00916"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v3",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   12,
+   3000,
+   100900
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "start_symbol": "USDC",
+  "gross_profit_start_units": 1.212773,
+  "gross_profit_eth": 0.0008458871282137953,
+  "gross_source": "pool_flow",
+  "profit_to": "third_party",
+  "profit_recipient": "0x82ccba35ad0c7a62230ef8ff337ac67f4cce0ea5",
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 1.24481e-05,
+  "coinbase_eth": 0.000799326485774501,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.000811774585774501,
+  "base_fee_eth": 2.3138476495904e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x7672b6752049b8a490caa9f0436d3df7ce171b45",
+  "tx_to": "0x000000000004444c5dc75cb358380d2e3de08a90",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "third_party",
+  "tx_hash": "0xd39ee091a1b4eeff394ed97303c944d4ed405d30c50bfe04a37a95bb2d1f4cba",
+  "etherscan": "https://etherscan.io/tx/0xd39ee091a1b4eeff394ed97303c944d4ed405d30c50bfe04a37a95bb2d1f4cba",
+  "block_number": 26605142,
+  "tx_index": 56,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "STRK",
+   "WETH",
+   "STRK"
+  ],
+  "path_tokens": [
+   "0xca14007eff0db1f8135f4c25b34de49ab0d42766",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xca14007eff0db1f8135f4c25b34de49ab0d42766"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0xac4fd96fcf729390a3c8044422a529028ec36751",
+   "0x311ce099976d72f9e093690fd1408a14ad4ed4da"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v2"
+  ],
+  "fees_ppm": [
+   10000,
+   3000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.003498980213564216,
+  "gross_profit_eth": 0.003498980213564216,
+  "gross_source": "pool_flow",
+  "profit_to": "third_party",
+  "profit_recipient": "0x0064a0ef934937bf7a038455b4cb2c3d0d6223b8",
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 0.000437903126101868,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.000437903126101868,
+  "base_fee_eth": 2.2465601802224e-05,
+  "fee_recipient": "0xdadb0d80178819f2319190d340ce9a924f783711",
+  "tx_from": "0xc71a7b146beaaddb5d250cb1ea5adf39dea7491b",
+  "tx_to": "0xcf3dd667e24dccfac5256383db5b65c3d32756bb",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "third_party",
+  "tx_hash": "0xf8315a16a4dcc4e0775a991e05401641b2ee29ae29de3294767cb9ba24230225",
+  "etherscan": "https://etherscan.io/tx/0xf8315a16a4dcc4e0775a991e05401641b2ee29ae29de3294767cb9ba24230225",
+  "block_number": 26590566,
+  "tx_index": 208,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "FET",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xaea46a60368a7bd060eec7df8cba43b7ef41ad85",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x744159757cac173a7a3ecf5e97adb10d1a725377",
+   "0x80235dd0d2b0fbac1fc5b9e04d4af3e030efd2b1026823affec8f5a6c9306c38"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   3000,
+   3499
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 2.7098451702131e-05,
+  "gross_profit_eth": 2.7098451702131e-05,
+  "gross_source": "pool_flow",
+  "profit_to": "third_party",
+  "profit_recipient": "0x124599e593991629d82539417894830176d7eacb",
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 2.00626e-13,
+  "coinbase_eth": 6.62833895918e-06,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 6.628339159805999e-06,
+  "base_fee_eth": 1.8386359136822e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x01e27124f0b8a926d3be0aa3ac5c125906bf94d0",
+  "tx_to": "0x10cef54e092a5e6b04a0f7909bbc0f9a5ddb151b",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "third_party",
+  "tx_hash": "0x8f5a16cea06ba4dbfc8b4c25cfcf62578631b68dcabafa8aaf3635fb5802de5d",
+  "etherscan": "https://etherscan.io/tx/0x8f5a16cea06ba4dbfc8b4c25cfcf62578631b68dcabafa8aaf3635fb5802de5d",
+  "block_number": 26612718,
+  "tx_index": 214,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "USDC",
+   "STRCx",
+   "UDS",
+   "USDC"
+  ],
+  "path_tokens": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x1aad217b8f78dba5e6693460e8470f8b1a3977f3",
+   "0x2162fdb116bc95d85b898bdae77e053ef0c36eaa",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0xabc4aca2bbede9a98563f7660e126272f1a86137ba07c655e4d4ec2245a933bf",
+   "0x4d0b4f9acb9865c660e4a945acf055cbe25b917b9576fa6c89a5b5270f9d5cf7",
+   "0x56ae3561f6c62ace22aab1dfa78009ed8ba69222"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v4",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   1066,
+   11989,
+   100
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "start_symbol": "USDC",
+  "gross_profit_start_units": 0.716941,
+  "gross_profit_eth": 0.0004906506401412987,
+  "gross_source": "pool_flow",
+  "profit_to": "third_party",
+  "profit_recipient": "0x82ccba35ad0c7a62230ef8ff337ac67f4cce0ea5",
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 1.237365e-05,
+  "coinbase_eth": 0.000461803333135572,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.000474176983135572,
+  "base_fee_eth": 1.3828379692401e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0xcca3a385fdc98c862398be519e10ffc9bf8cbcfc",
+  "tx_to": "0x000000000004444c5dc75cb358380d2e3de08a90",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "third_party",
+  "tx_hash": "0x683ab0b997c80addfd111ab544d6aec1b941a9b011518a31d6e04509fbf8e095",
+  "etherscan": "https://etherscan.io/tx/0x683ab0b997c80addfd111ab544d6aec1b941a9b011518a31d6e04509fbf8e095",
+  "block_number": 26600716,
+  "tx_index": 347,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "HYPER",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa86c39fa8341adc5219f355468fc78cec7e8702b",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x96d26bd94618b3c7648574ae778e942abbcda698",
+   "0x892e2178cff3bc833a8c1f8892c41c25e9edc96402e06f82b4d6b6bb9e5e90db"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   3000,
+   9991
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.00017297555212648,
+  "gross_profit_eth": 0.00017297555212648,
+  "gross_source": "pool_flow",
+  "profit_to": "third_party",
+  "profit_recipient": "0x7244a9c547aa67a49eeb105f8144da57e2675d89",
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": -2.660072e-11,
+  "priority_fee_eth": 5.680212737199e-06,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 5.680212737199e-06,
+  "base_fee_eth": 0.000166664204428029,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x19c1dda136aa45b8a89ad6deb8c1ba086bcb06a5",
+  "tx_to": "0xa1bf34ef70af34a9865da1ede1b12480ecb5790a",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "third_party",
+  "tx_hash": "0x1698a043c282f9610ab04cffa14ad3bff32a817d1cc8796309dfd1be3d4c9def",
+  "etherscan": "https://etherscan.io/tx/0x1698a043c282f9610ab04cffa14ad3bff32a817d1cc8796309dfd1be3d4c9def",
+  "block_number": 26602881,
+  "tx_index": 112,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "USDT",
+   "WETH",
+   "USDT"
+  ],
+  "path_tokens": [
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+   "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   500,
+   100
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 1.3716913301357e-05,
+  "gross_profit_eth": 1.3716913301357e-05,
+  "gross_source": "pool_flow",
+  "profit_to": "third_party",
+  "profit_recipient": "0x74b7da0c6d1c063ab31c09a1d899abbafba2612b",
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 1.40645715492e-05,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 1.40645715492e-05,
+  "base_fee_eth": 1.9542866267712e-05,
+  "fee_recipient": "0xfb74767c1ce1aada0a0e114441173b57f8c1571b",
+  "tx_from": "0x25204763dee699ed032a428cf59023b93cae6e7e",
+  "tx_to": "0x6d27c03698d17b6ec6dd1be0a6be64e6a2c68ffe",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "third_party",
+  "tx_hash": "0xfc2225bbe1242a98b0ea0c9846c810a96bfd8e673c8195bbba97ed897b885348",
+  "etherscan": "https://etherscan.io/tx/0xfc2225bbe1242a98b0ea0c9846c810a96bfd8e673c8195bbba97ed897b885348",
+  "block_number": 26602187,
+  "tx_index": 69,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "USDC",
+   "UDS",
+   "USDT",
+   "USDC"
+  ],
+  "path_tokens": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x712bd4beb54c6b958267d9db0259abdbb0bff606",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x9dc29e77584e464811103de6b0e55cdc15fd9fc0a422308de30c784fb7a5540a",
+   "0xa9de9685d373763b424d42a9b01bb87999e110d9",
+   "0xe018f09af38956affdfeab72c2cefbcd4e6fee44d09df7525ec9dba3e51356a5"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v3",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   998502,
+   3000,
+   125
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "start_symbol": "USDC",
+  "gross_profit_start_units": 0.115049,
+  "gross_profit_eth": 7.827859266548544e-05,
+  "gross_source": "pool_flow",
+  "profit_to": "third_party",
+  "profit_recipient": "0x82ccba35ad0c7a62230ef8ff337ac67f4cce0ea5",
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 5.767704730494e-05,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 5.767704730494e-05,
+  "base_fee_eth": 1.6867168543937e-05,
+  "fee_recipient": "0xfb74767c1ce1aada0a0e114441173b57f8c1571b",
+  "tx_from": "0xc6e29db9a97a0e45eb5b2f1e0185305c408f013f",
+  "tx_to": "0x000000000004444c5dc75cb358380d2e3de08a90",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "third_party",
+  "tx_hash": "0xa3ac103a6810375d12a7b150e33e06466961591e00516466cb1f84f8fc5bff97",
+  "etherscan": "https://etherscan.io/tx/0xa3ac103a6810375d12a7b150e33e06466961591e00516466cb1f84f8fc5bff97",
+  "block_number": 26590893,
+  "tx_index": 203,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "USDC",
+   "nUSDE",
+   "UDS",
+   "USDT",
+   "USDC"
+  ],
+  "path_tokens": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x29498121c3d5a5874a8b9a2a412a4db417ae1928",
+   "0x712bd4beb54c6b958267d9db0259abdbb0bff606",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  ],
+  "path_cycles": [
+   4
+  ],
+  "path_pools": [
+   "0x3f2846adc21a403cef9521d3cdfa7b0029ea897602d8bd4ac6dc4c03043d07b5",
+   "0x42098f21f1102cb3956d71f678f48dfcbab30b43e9e3966406ec7774e2a07a96",
+   "0xa9de9685d373763b424d42a9b01bb87999e110d9",
+   "0x0fb0e40cec3bb23e13abc585958a93c796fbea56955e19a23727a716a0423239"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v4",
+   "uniswap_v3",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   2,
+   990010,
+   3000,
+   9
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "start_symbol": "USDC",
+  "gross_profit_start_units": 0.109487,
+  "gross_profit_eth": 7.730610979746444e-05,
+  "gross_source": "pool_flow",
+  "profit_to": "third_party",
+  "profit_recipient": "0x82ccba35ad0c7a62230ef8ff337ac67f4cce0ea5",
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 5.4675507213264e-05,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 5.4675507213264e-05,
+  "base_fee_eth": 1.9200322425176e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x2d2e3fd059e1413a4e0b45160d2920b55dde7d97",
+  "tx_to": "0x000000000004444c5dc75cb358380d2e3de08a90",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "third_party",
+  "tx_hash": "0xaba19303e60f908536f1c60a256090aa7c5043a387d04fd66a077b4f2c656770",
+  "etherscan": "https://etherscan.io/tx/0xaba19303e60f908536f1c60a256090aa7c5043a387d04fd66a077b4f2c656770",
+  "block_number": 26584154,
+  "tx_index": 165,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "USDC",
+   "DAI",
+   "WETH",
+   "USDC"
+  ],
+  "path_tokens": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x6b175474e89094c44da98b954eedeac495271d0f",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x5777d92f208679db4b9778590fa3cab3ac9e2168",
+   "0x60594a405d53811d3bc4766596efd80fd545a270",
+   "0xe0554a476a092703abdb3ef35c80e0d76d32939f"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   100,
+   500,
+   100
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 3.186994940655e-05,
+  "gross_profit_eth": 3.186994940655e-05,
+  "gross_source": "pool_flow",
+  "profit_to": "third_party",
+  "profit_recipient": "0x9b79e77353ed94aaad3fad1fc8b42e509f6e0437",
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 3.0760232987721e-05,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 3.0760232987721e-05,
+  "base_fee_eth": 5.6639716636214e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x172fd07ec2b5c464637d63b948310e5189d638ba",
+  "tx_to": "0xe9d344acaaa256c78763df209bff43887a8c705f",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "sandwich_close",
+  "tx_hash": "0xc1f606cc3d87d10e7f476c8d52c1f86eb5743083e529d5cc85399390b5941017",
+  "etherscan": "https://etherscan.io/tx/0xc1f606cc3d87d10e7f476c8d52c1f86eb5743083e529d5cc85399390b5941017",
+  "block_number": 26614617,
+  "tx_index": 225,
+  "classification": "sandwich_close",
+  "path_symbols": [
+   "WETH",
+   "SNT",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x744d70fdbe2ba4cf95131626614a1763df805b9e",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x084b5191bd08412952337b1108b6e5942418928f",
+   "0x59e7bee6374a3f6ecb33180ece978fd4f2b7cea2"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v2"
+  ],
+  "fees_ppm": [
+   3000,
+   3000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 67.18603945321335,
+  "gross_profit_eth": 67.18603945321335,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": "0x8bb510a3860e0ad2a0f2794a90cbf14b1b85a2f0",
+  "sandwich_id": "0x5f95e9fa1666bace83f9c5a64940b2b206443b98f1217aa6749e1caabd982203",
+  "sandwich_net_eth": 0.004051542880432635,
+  "executor_net_start_units": 0.0,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 0.003038904215676991,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.003038904215676991,
+  "base_fee_eth": 2.2849105150332e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x595caa1ce7d8cb5df54c017d07d86ed0e24a3b2c",
+  "tx_to": "0x6338afee3ff32599bff2ce3d8b7604bd6d6a41a7",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "sandwich_close",
+  "tx_hash": "0xe8ce8025ced979dc482fa3fda0d7a9c2affc72dbb7941a483834ce448df27411",
+  "etherscan": "https://etherscan.io/tx/0xe8ce8025ced979dc482fa3fda0d7a9c2affc72dbb7941a483834ce448df27411",
+  "block_number": 26580625,
+  "tx_index": 213,
+  "classification": "sandwich_close",
+  "path_symbols": [
+   "WETH",
+   "BITCOIN",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x72e4f9f808c49a2a61de9c5896298920dc4eeea9",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x25392d7129040710f152174af5019004a6f9b18d",
+   "0x2cc846fff0b08fb3bffad71f53a60b4b6e6d6482"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v2"
+  ],
+  "fees_ppm": [
+   3000,
+   3000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 60.797947863959074,
+  "gross_profit_eth": 60.797947863959074,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": "0xc1e160b7a0939a73d0a22ed3e7aaf3b92fc55be797f371c8007c057a3d0987d4",
+  "sandwich_net_eth": 0.0004058701144984411,
+  "executor_net_start_units": 60.797947863959074,
+  "priority_fee_eth": 0.00034957715360412,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.00034957715360412,
+  "base_fee_eth": 2.638403757964e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0xae2fc483527b8ef99eb5d9b44875f005ba1fae13",
+  "tx_to": "0x1f2f10d1c40777ae1da742455c65828ff36df387",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "sandwich_close",
+  "tx_hash": "0x6c5bea6926d839c8d6b4aa2a515ccfc8d87e49d61be841bb96a49b5cf3ae0b30",
+  "etherscan": "https://etherscan.io/tx/0x6c5bea6926d839c8d6b4aa2a515ccfc8d87e49d61be841bb96a49b5cf3ae0b30",
+  "block_number": 26589916,
+  "tx_index": 6,
+  "classification": "sandwich_close",
+  "path_symbols": [
+   "WETH",
+   "eMDR",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x468eabcb5c914ac59e72691f8fc970880a94f4b3",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0xc3dc20a8ed888c21205c225aef9a15f772985011",
+   "0x34a2a52f265042bbc91e524386a4fcaacf36a6f5"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v2"
+  ],
+  "fees_ppm": [
+   10000,
+   3000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 24.99578591105498,
+  "gross_profit_eth": 24.99578591105498,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": "0x26c8b3ccaf37cb81339f74d5ffa351d3198353e93c1f3ce3baa2a20c65bdcc74",
+  "sandwich_net_eth": 0.0003747937400682133,
+  "executor_net_start_units": 24.995450588741914,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 0.000335322313065596,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.000335322313065596,
+  "base_fee_eth": 1.7803757645352e-05,
+  "fee_recipient": "0xdadb0d80178819f2319190d340ce9a924f783711",
+  "tx_from": "0xd672418ab099fbdfbcb212c33a7f9d811e5cba26",
+  "tx_to": "0xbadc0de76438f9524d42c219b390636196bfbdfc",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "sandwich_close",
+  "tx_hash": "0x37e093aea0a69c51489325b9237014833ac1ebba522e00e8e1ac28d5f4b42af9",
+  "etherscan": "https://etherscan.io/tx/0x37e093aea0a69c51489325b9237014833ac1ebba522e00e8e1ac28d5f4b42af9",
+  "block_number": 26605489,
+  "tx_index": 195,
+  "classification": "sandwich_close",
+  "path_symbols": [
+   "WETH",
+   "uPEG",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x44b28991b167582f18ba0259e0173176ca125505",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x94af294207a2c592c08a39c82a7df42a18613d986eeb520b7164fe9ccd66a000",
+   "0x21ff5cf76f562c6fb3871b59133a9e214ebc0078"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v2"
+  ],
+  "fees_ppm": [
+   10000,
+   3000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 3.8927050447047886,
+  "gross_profit_eth": 3.8927050447047886,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": "0x6aa4101bdee46e012af6b54f7454fff9ae4fded2b58aec966a88862416f70967",
+  "sandwich_net_eth": 4.415011969127747e-05,
+  "executor_net_start_units": 3.8927050447047886,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 9.880879509504e-06,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 9.880879509504e-06,
+  "base_fee_eth": 1.2106108145682e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0xa85b93983767729fcceac60e32a0bf87cd632108",
+  "tx_to": "0x4b1d532131fdf4a8e6bacc84dc309442966eb3ff",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "sandwich_close",
+  "tx_hash": "0x5dfbb1238f43dd59efc0f332e870762b4df96788b385908074ff58882f4fe683",
+  "etherscan": "https://etherscan.io/tx/0x5dfbb1238f43dd59efc0f332e870762b4df96788b385908074ff58882f4fe683",
+  "block_number": 26615278,
+  "tx_index": 218,
+  "classification": "sandwich_close",
+  "path_symbols": [
+   "WETH",
+   "DSync",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xf94e7d0710709388bce3161c32b4eea56d3f91cc",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0xbe24f9952bf2a15bc4d2661151049d9588d6c0cb",
+   "0x1ffec7119e315b15852557f654ae0052f76e6ae1"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v2"
+  ],
+  "fees_ppm": [
+   10000,
+   3000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.001237504876954782,
+  "gross_profit_eth": 0.001237504876954782,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": "0x180f321fd2bba644a9484a319f923762147c2f0901c0b7077396216ff7f29c16",
+  "sandwich_net_eth": 4.770043692764697e-05,
+  "executor_net_start_units": 0.001237504876954782,
+  "priority_fee_eth": 2.6493736322214e-05,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 2.6493736322214e-05,
+  "base_fee_eth": 9.992118799158e-06,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0xa98e43a4ec35d0a9612051df351dca70f8d4562b",
+  "tx_to": "0xe56f811fb6c50180e512e4465fc1a6b18f4ee756",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "sandwich_close",
+  "tx_hash": "0xfc7174f06089981b355bfa909dab9aa8422ad912725421cba5a1363605fe2a0d",
+  "etherscan": "https://etherscan.io/tx/0xfc7174f06089981b355bfa909dab9aa8422ad912725421cba5a1363605fe2a0d",
+  "block_number": 26583561,
+  "tx_index": 155,
+  "classification": "sandwich_close",
+  "path_symbols": [
+   "WETH",
+   "HIGH",
+   "UNI",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x71ab77b7dbb4fa7e017bc15090b2163221420282",
+   "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x3854612b93b140726167cca5418b01e832515d42",
+   "0xb35fa40927ba34e2177dd8b964ec92fe204ae1e8",
+   "0xfaa318479b7755b2dbfdd34dc306cb28b420ad12"
+  ],
+  "venues": [
+   "uniswap_v2",
+   "uniswap_v2",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   3000,
+   3000,
+   500
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.1336764455758584,
+  "gross_profit_eth": 0.1336764455758584,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": "0x6c622c1494a9b20101920f7c3e0b3890685410f002ff447b1946f99f61b86e13",
+  "sandwich_net_eth": 0.0008370568265481382,
+  "executor_net_start_units": 0.1336764455758584,
+  "priority_fee_eth": 5.080553681712e-06,
+  "coinbase_eth": 0.000700802724748659,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.000705883278430371,
+  "base_fee_eth": 4.8044047156376e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0xdee2f2b830cbc867cdc18c1df5da8728f2a50d4e",
+  "tx_to": "0x8f8d0ae3e2d11b3b3f962aab7d19ebe01345cbd9",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "sandwich_close",
+  "tx_hash": "0x06768f5e4e25cf0e95d775d7936b5e47b2487b69a5b6c6c8cedd2598c7080051",
+  "etherscan": "https://etherscan.io/tx/0x06768f5e4e25cf0e95d775d7936b5e47b2487b69a5b6c6c8cedd2598c7080051",
+  "block_number": 26614079,
+  "tx_index": 51,
+  "classification": "sandwich_close",
+  "path_symbols": [
+   "WETH",
+   "MLN",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xec67005c4e498ec7f55e092bd1d35cbc47c91892",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x15ab0333985fd1e289adf4fbbe19261454776642",
+   "0x2f8ac927aa94293461c75406e90ec0ccfb2748d9"
+  ],
+  "venues": [
+   "uniswap_v2",
+   "sushiswap_v2"
+  ],
+  "fees_ppm": [
+   3000,
+   3000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.2256523671466148,
+  "gross_profit_eth": 0.2256523671466148,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": "0xc35f41f0a3303f8bd3e15adab0b3ce3566f241370908db1f3d4e356aaf08afa6",
+  "sandwich_net_eth": 6.912159304908738e-05,
+  "executor_net_start_units": 0.2256523671466148,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 2.6720405102592e-05,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 2.6720405102592e-05,
+  "base_fee_eth": 8.439994040368e-06,
+  "fee_recipient": "0x396343362be2a4da1ce0c1c210945346fb82aa49",
+  "tx_from": "0xa85b93983767729fcceac60e32a0bf87cd632108",
+  "tx_to": "0x4b1d532131fdf4a8e6bacc84dc309442966eb3ff",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "sandwich_close",
+  "tx_hash": "0x94b631911274f257aa0ea81314056d28b683a343668092ea06670573831ccf84",
+  "etherscan": "https://etherscan.io/tx/0x94b631911274f257aa0ea81314056d28b683a343668092ea06670573831ccf84",
+  "block_number": 26600011,
+  "tx_index": 63,
+  "classification": "sandwich_close",
+  "path_symbols": [
+   "WETH",
+   "IOTX",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x6fb3e0a217407efff7ca062d46c26e5d60a14d69",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   2
+  ],
+  "path_pools": [
+   "0x3aacfbc97573ed2f57f3feedbacc99c52cdeeab6",
+   "0x489cebe6cd5dc5dcb7047a1f0d4f358a5d2fb295"
+  ],
+  "venues": [
+   "uniswap_v2",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   3000,
+   3000
+  ],
+  "path_complete": true,
+  "uncovered_in": [],
+  "uncovered_out": [],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.003204510633286366,
+  "gross_profit_eth": 0.003204510633286366,
+  "gross_source": "pool_flow",
+  "profit_to": null,
+  "profit_recipient": null,
+  "sandwich_id": "0x4499eefb45c68f708c1e2f861a290b282216084ca82bf6746bda4eb17f8a8a08",
+  "sandwich_net_eth": 0.00015757026244520586,
+  "executor_net_start_units": 0.003204510633286366,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 5.4331565277184e-05,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 5.4331565277184e-05,
+  "base_fee_eth": 2.4776526156513e-05,
+  "fee_recipient": "0xdadb0d80178819f2319190d340ce9a924f783711",
+  "tx_from": "0xa85b93983767729fcceac60e32a0bf87cd632108",
+  "tx_to": "0x4b1d532131fdf4a8e6bacc84dc309442966eb3ff",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "relies_on_netting",
+  "tx_hash": "0x8e0a5df39e445e08d3c15344c10d3bfc444e2954fb2c39f0dbfe4273dc9ff085",
+  "etherscan": "https://etherscan.io/tx/0x8e0a5df39e445e08d3c15344c10d3bfc444e2954fb2c39f0dbfe4273dc9ff085",
+  "block_number": 26575502,
+  "tx_index": 2,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "USDC",
+   "WETH",
+   "USDT",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   4
+  ],
+  "path_pools": [
+   "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+   "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+   "0x4e68ccd3e89f51c3074ca5072bbac773960dfa36",
+   "0x11b815efb8f581194ae79006d24e0d814b7697f6"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v3",
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   500,
+   3000,
+   3000,
+   500
+  ],
+  "path_complete": false,
+  "uncovered_in": [
+   "0xdac17f958d2ee523a2206206994597c13d831ec7"
+  ],
+  "uncovered_out": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  ],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 6.008605245622795,
+  "gross_profit_eth": 6.008605245622795,
+  "gross_source": "executor_net",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 6.008605245622795,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 5.588027734580429,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 5.588027734580429,
+  "base_fee_eth": 0.000316235653236845,
+  "fee_recipient": "0xfb74767c1ce1aada0a0e114441173b57f8c1571b",
+  "tx_from": "0xa18fd8b6ff7091b15f9bc1c3876e6529a0f8e7aa",
+  "tx_to": "0xa939b017bfebe625f31e8dc09f153ee1529ddc61",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "relies_on_netting",
+  "tx_hash": "0xa8388ab9884cb880563c1fd1fcc8dfb171eeae07badfe31410a0ea58cee41942",
+  "etherscan": "https://etherscan.io/tx/0xa8388ab9884cb880563c1fd1fcc8dfb171eeae07badfe31410a0ea58cee41942",
+  "block_number": 26576259,
+  "tx_index": 14,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "USDT",
+   "WETH",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   4
+  ],
+  "path_pools": [
+   "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+   "0x72331fcb696b0151904c03584b66dc8365bc63f8a144d89a773384e3a579ca73",
+   "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+   "0x00b9edc1583bf6ef09ff3a09f6c23ecb57fd7d0bb75625717ec81eed181e22d7"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v4",
+   "uniswap_v3",
+   "uniswap_v4"
+  ],
+  "fees_ppm": [
+   500,
+   625,
+   500,
+   125
+  ],
+  "path_complete": false,
+  "uncovered_in": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  ],
+  "uncovered_out": [
+   "0xdac17f958d2ee523a2206206994597c13d831ec7"
+  ],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.031052823865582026,
+  "gross_profit_eth": 0.031052823865582023,
+  "gross_source": "executor_net",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.031052823865582026,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 0.027855133029839163,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.027855133029839163,
+  "base_fee_eth": 0.000100411588823717,
+  "fee_recipient": "0x7122182f93c5a15f8a578874fc326ffaf26a7dde",
+  "tx_from": "0xbc7b4ec075e50f40616d2570ac658fa97ada0000",
+  "tx_to": "0x402b636cb31211eb07f9df79add0fb4ebabf4f77",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "relies_on_netting",
+  "tx_hash": "0x133939f9e1b3342e9f04429ca4855f3fae27e7c2d86ed673bf38ab09967fa5cd",
+  "etherscan": "https://etherscan.io/tx/0x133939f9e1b3342e9f04429ca4855f3fae27e7c2d86ed673bf38ab09967fa5cd",
+  "block_number": 26622910,
+  "tx_index": 130,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "WBTC",
+   "cirBTC",
+   "USDC",
+   "USDT",
+   "WETH",
+   "WETH",
+   "LEO",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+   "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x2af5d2ad76741191d15dfe7bf6ac92d4bd912ca3",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   5,
+   2
+  ],
+  "path_pools": [
+   "0x8bf57a4df3eb6d8afbb62eabd0edec56c2f6c0b6f774a055f82f9eb75d1062fc",
+   "0xcceef8a17d01e0097bd1ab51687754c86456363b",
+   "0x09c5f9b273de8d41e5dce0867ca67e78c92a3a32",
+   "0x0fb0e40cec3bb23e13abc585958a93c796fbea56955e19a23727a716a0423239",
+   "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+   "0x523a36ad73c402e456f49b04f0fe8eba5a8c85cd",
+   "0x758a5f59b3ebe8a5cb9e6a09b5b876d2414042cd"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v3",
+   "uniswap_v3",
+   "uniswap_v4",
+   "uniswap_v3",
+   "uniswap_v2",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   375,
+   100,
+   100,
+   9,
+   500,
+   3000,
+   10000
+  ],
+  "path_complete": false,
+  "uncovered_in": [
+   "0xdac17f958d2ee523a2206206994597c13d831ec7"
+  ],
+  "uncovered_out": [
+   "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599"
+  ],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.006949029104574243,
+  "gross_profit_eth": 0.006949029104574243,
+  "gross_source": "executor_net",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.006949029104574243,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 0.003690323914922594,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.003690323914922594,
+  "base_fee_eth": 0.001791758930424201,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x777cc339592d1949af3fd355f8df408472171e21",
+  "tx_to": "0x9fc77f4251840037858a78fc29cd0a79d062d438",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "relies_on_netting",
+  "tx_hash": "0x807046eccf2914d4b999f2f0f427239173eca6bf5914992204a3ffd50a850e79",
+  "etherscan": "https://etherscan.io/tx/0x807046eccf2914d4b999f2f0f427239173eca6bf5914992204a3ffd50a850e79",
+  "block_number": 26606693,
+  "tx_index": 203,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "01",
+   "USDC",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x32708538a107253b51a735a724330a23106ca4ca",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x15d657e5b397f126387281f813af11d4a4f2d49c88b72f9b94d20a1f83381935",
+   "0x7102dc0d1eddb72b3d4284f097072bd240caf5df6c11c9eb4ad797883328874a",
+   "0xe0554a476a092703abdb3ef35c80e0d76d32939f"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v4",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   10990,
+   9991,
+   100
+  ],
+  "path_complete": false,
+  "uncovered_in": [
+   "0x32708538a107253b51a735a724330a23106ca4ca"
+  ],
+  "uncovered_out": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  ],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.000440500989185013,
+  "gross_profit_eth": 0.000440500989185013,
+  "gross_source": "executor_net",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.000376760496049941,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 0.000376760496049941,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 0.000376760496049941,
+  "base_fee_eth": 4.18734006327e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x4bddad8237dc173b26f798628426fe4fac7db448",
+  "tx_to": "0x0c258a011da68c2be7d48316a9ba06a28a2af6c3",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "relies_on_netting",
+  "tx_hash": "0x191eb2853bd763a64fa9de236a66feba3a43255416c5017503706a4bb5ccca53",
+  "etherscan": "https://etherscan.io/tx/0x191eb2853bd763a64fa9de236a66feba3a43255416c5017503706a4bb5ccca53",
+  "block_number": 26593220,
+  "tx_index": 274,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "COTI",
+   "WBEAM",
+   "ENA",
+   "WETH",
+   "COTI"
+  ],
+  "path_tokens": [
+   "0xddb3422497e61e13543bea06989c0789117555c5",
+   "0xe5acbb03d73267c03349c76ead672ee4d941f499",
+   "0x57e114b691db790c35207b2e685d4a43181e6061",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xddb3422497e61e13543bea06989c0789117555c5"
+  ],
+  "path_cycles": [
+   4
+  ],
+  "path_pools": [
+   "0x2708509468a63410b1e576c275465b028428120c29d1cdf57f15264ca25c9073",
+   "0xae8b85dbca94a2fe6b9ec3aba4d9cb6dc1747fe7990770744c2d82e97653702a",
+   "0xc3db44adc1fcdfd5671f555236eae49f4a8eea18",
+   "0xa2b04f8133fc25887a436812eae384e32a8a84f2"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v4",
+   "uniswap_v3",
+   "uniswap_v2"
+  ],
+  "fees_ppm": [
+   9991,
+   2899,
+   3000,
+   3000
+  ],
+  "path_complete": false,
+  "uncovered_in": [
+   "0xddb3422497e61e13543bea06989c0789117555c5"
+  ],
+  "uncovered_out": [
+   "0xe5acbb03d73267c03349c76ead672ee4d941f499"
+  ],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.00021181206536906,
+  "gross_profit_eth": 0.00021181206536906,
+  "gross_source": "executor_net",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.00021181206536906,
+  "priority_fee_eth": 2.4424437601035e-05,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 2.4424437601035e-05,
+  "base_fee_eth": 0.00018607557092376,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x8144b9c74895902adf0ad5bd9c057961020ded65",
+  "tx_to": "0x0c8c5891a41078cef36970932d5c05dc1de7288b",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "relies_on_netting",
+  "tx_hash": "0x2aa14aa2edf9fa4ace9eaa4d7d4e9fe811e3668316d1baf0351e0a4307e875bf",
+  "etherscan": "https://etherscan.io/tx/0x2aa14aa2edf9fa4ace9eaa4d7d4e9fe811e3668316d1baf0351e0a4307e875bf",
+  "block_number": 26601329,
+  "tx_index": 107,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WETH",
+   "TEL",
+   "BEARDY",
+   "WETH"
+  ],
+  "path_tokens": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x467bccd9d29f223bce8043b84e8c8b282827790f",
+   "0x32c6f1c1731ff8f98ee2ede8954f696446307846",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x291c69fdaebd3cbe953843da243f8605a766a268",
+   "0x1cae18c2e6a002ccc72b44911f9325fba7a7f0bb",
+   "0xbd35130bd84a3f016d1b6af257e0e0544887a42a"
+  ],
+  "venues": [
+   "uniswap_v2",
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   3000,
+   10000,
+   10000
+  ],
+  "path_complete": false,
+  "uncovered_in": [
+   "0x467bccd9d29f223bce8043b84e8c8b282827790f"
+  ],
+  "uncovered_out": [
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  ],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 0.000129868090856086,
+  "gross_profit_eth": 0.000129868090856086,
+  "gross_source": "executor_net",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.000129868090856086,
+  "priority_fee_eth": 9.417764494355e-06,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 9.417764494355e-06,
+  "base_fee_eth": 0.000119151622814286,
+  "fee_recipient": "0xdadb0d80178819f2319190d340ce9a924f783711",
+  "tx_from": "0x124ae9d407c6644688f6a667d6a205f26ac36b30",
+  "tx_to": "0x4a00d2e63732932d00f3005c006141fe85000000",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "relies_on_netting",
+  "tx_hash": "0x225fe7b4970bf030c1d618f4b1fc860ea1c6378f3cf780d36e5b4e8b3ba1cd49",
+  "etherscan": "https://etherscan.io/tx/0x225fe7b4970bf030c1d618f4b1fc860ea1c6378f3cf780d36e5b4e8b3ba1cd49",
+  "block_number": 26616295,
+  "tx_index": 21,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "USDC",
+   "XSGD",
+   "UDS",
+   "USDC"
+  ],
+  "path_tokens": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x70e8de73ce538da2beed35d14187f6959a8eca96",
+   "0x2162fdb116bc95d85b898bdae77e053ef0c36eaa",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x6279653c28f138c8b31b8a0f6f8cd2c58e8c1705",
+   "0xc3605c15b17fd8293da58e5003d36aece9b07327c3e192faa520bc14656a2834",
+   "0x56ae3561f6c62ace22aab1dfa78009ed8ba69222"
+  ],
+  "venues": [
+   "uniswap_v3",
+   "uniswap_v4",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   500,
+   10990,
+   100
+  ],
+  "path_complete": false,
+  "uncovered_in": [
+   "0x70e8de73ce538da2beed35d14187f6959a8eca96"
+  ],
+  "uncovered_out": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  ],
+  "start_token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "start_symbol": "USDC",
+  "gross_profit_start_units": 0.116281,
+  "gross_profit_eth": 7.947297588447036e-05,
+  "gross_source": "executor_net",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 0.116281,
+  "priority_fee_eth": 4.9926801163765e-05,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 4.9926801163765e-05,
+  "base_fee_eth": 2.126867528501e-05,
+  "fee_recipient": "0x396343362be2a4da1ce0c1c210945346fb82aa49",
+  "tx_from": "0x124ae9d407c6644688f6a667d6a205f26ac36b30",
+  "tx_to": "0x4a00d2e63732932d00f3005c006141fe85000000",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "relies_on_netting",
+  "tx_hash": "0x588ff0f0ec7f3e1191b0b7f0a68e059daa799c18b45d094a5a860390ca4e4872",
+  "etherscan": "https://etherscan.io/tx/0x588ff0f0ec7f3e1191b0b7f0a68e059daa799c18b45d094a5a860390ca4e4872",
+  "block_number": 26575378,
+  "tx_index": 8,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "USDC",
+   "WBTC",
+   "USDT",
+   "WETH",
+   "USDC"
+  ],
+  "path_tokens": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  ],
+  "path_cycles": [
+   4
+  ],
+  "path_pools": [
+   "0x3ea74c37fbb79dfcd6d760870f0f4e00cf4c3960b3259d0d43f211c0547394c1",
+   "0x4a24fcf3c1cbebd80d09537c7aa15adf2d228aa1b9ba1b0e5fb82e66dc96c0d2",
+   "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
+   "0xe0554a476a092703abdb3ef35c80e0d76d32939f"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v4",
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   625,
+   625,
+   100,
+   100
+  ],
+  "path_complete": false,
+  "uncovered_in": [
+   "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599"
+  ],
+  "uncovered_out": [
+   "0xdac17f958d2ee523a2206206994597c13d831ec7"
+  ],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 5.6511891249284e-05,
+  "gross_profit_eth": 5.6511891249284e-05,
+  "gross_source": "executor_net",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 5.6511891249284e-05,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 1.67655098454e-07,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 1.67655098454e-07,
+  "base_fee_eth": 5.0774857451904e-05,
+  "fee_recipient": "0xfb74767c1ce1aada0a0e114441173b57f8c1571b",
+  "tx_from": "0xf7f343e2e9374bbe5247ab8158f2686d4fca2d86",
+  "tx_to": "0xf7f343e2e9374bbe5247ab8158f2686d4fca2d86",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "relies_on_netting",
+  "tx_hash": "0xd22d9705f102413e0d6f515553ae160a3873de74335e83d8ff5b4c588c0e3c96",
+  "etherscan": "https://etherscan.io/tx/0xd22d9705f102413e0d6f515553ae160a3873de74335e83d8ff5b4c588c0e3c96",
+  "block_number": 26611542,
+  "tx_index": 199,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "WOO",
+   "USDC",
+   "BPF",
+   "WBTC",
+   "WETH",
+   "WOO"
+  ],
+  "path_tokens": [
+   "0x4691937a7508860f876c9c0a2a617e7d9e945d4b",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x5197fbe1a86679ff1360e27862bf88b0c5119bd8",
+   "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x4691937a7508860f876c9c0a2a617e7d9e945d4b"
+  ],
+  "path_cycles": [
+   5
+  ],
+  "path_pools": [
+   "0xf5ca27927ffb16bd8c870dcb49750146cce8217c",
+   "0xb2aa61b5bf5da7b39404a89d20fd9cf10076b77d",
+   "0x6e750877590daa2f05937a614fcbd5e6d1eae459",
+   "0x3d8a4e3c8985f514808a901424724c9bc03b7a5b5ac3ca8b679d4681690d1e7f",
+   "0x6ada49aeccf6e556bb7a35ef0119cc8ca795294a"
+  ],
+  "venues": [
+   "sushiswap_v2",
+   "uniswap_v2",
+   "uniswap_v2",
+   "uniswap_v4",
+   "uniswap_v2"
+  ],
+  "fees_ppm": [
+   3000,
+   3000,
+   3000,
+   125,
+   3000
+  ],
+  "path_complete": false,
+  "uncovered_in": [
+   "0x4691937a7508860f876c9c0a2a617e7d9e945d4b"
+  ],
+  "uncovered_out": [
+   "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599"
+  ],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 4.6806104996239e-05,
+  "gross_profit_eth": 4.6806104996239e-05,
+  "gross_source": "executor_net",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 4.6806104996239e-05,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 1.7316043282912e-05,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 1.7316043282912e-05,
+  "base_fee_eth": 2.81845377801e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x5b910acfd622224a92913e45973c12f02228221a",
+  "tx_to": "0x0c8c5891a41078cef36970932d5c05dc1de7288b",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "relies_on_netting",
+  "tx_hash": "0x2e7b67c58f0208bb75b6218f3d70bda5eb7308b7cb6662a37a5559c9731a8f20",
+  "etherscan": "https://etherscan.io/tx/0x2e7b67c58f0208bb75b6218f3d70bda5eb7308b7cb6662a37a5559c9731a8f20",
+  "block_number": 26613527,
+  "tx_index": 40,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "USDC",
+   "USDT",
+   "WETH",
+   "USDC"
+  ],
+  "path_tokens": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x2b21c65d9a7dc6926ee330a1c6e5a8037fd81774f3dc066536f800128e39f634",
+   "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
+   "0xe0554a476a092703abdb3ef35c80e0d76d32939f"
+  ],
+  "venues": [
+   "uniswap_v4",
+   "uniswap_v3",
+   "uniswap_v3"
+  ],
+  "fees_ppm": [
+   15,
+   100,
+   100
+  ],
+  "path_complete": false,
+  "uncovered_in": [
+   "0xdac17f958d2ee523a2206206994597c13d831ec7"
+  ],
+  "uncovered_out": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  ],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 4.4756182352116e-05,
+  "gross_profit_eth": 4.4756182352116e-05,
+  "gross_source": "executor_net",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 4.4756182352116e-05,
+  "priority_fee_eth": 1.661583109328e-05,
+  "coinbase_eth": 0.0,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 1.661583109328e-05,
+  "base_fee_eth": 2.579819318552e-05,
+  "fee_recipient": "0xfb74767c1ce1aada0a0e114441173b57f8c1571b",
+  "tx_from": "0x1d042c727d3f0b228a7438378e531773d1d8e353",
+  "tx_to": "0xb4ef300b1139d1dc313b29d2f19970b10a63bfc8",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ },
+ {
+  "sample_group": "relies_on_netting",
+  "tx_hash": "0x8100be2b502fb13e7734c2356904db9c8b9a9c7ece95a3ea2b109cfd22da66b7",
+  "etherscan": "https://etherscan.io/tx/0x8100be2b502fb13e7734c2356904db9c8b9a9c7ece95a3ea2b109cfd22da66b7",
+  "block_number": 26610126,
+  "tx_index": 225,
+  "classification": "atomic_arb",
+  "path_symbols": [
+   "COMP",
+   "UNI",
+   "WETH",
+   "COMP"
+  ],
+  "path_tokens": [
+   "0xc00e94cb662c3520282e6f5717214004a7f26888",
+   "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xc00e94cb662c3520282e6f5717214004a7f26888"
+  ],
+  "path_cycles": [
+   3
+  ],
+  "path_pools": [
+   "0x83c72bf7c69795b53497db3d214b4e42362f1b5e",
+   "0xfaa318479b7755b2dbfdd34dc306cb28b420ad12",
+   "0xcffdded873554f362ac02f8fb1f02e5ada10516f"
+  ],
+  "venues": [
+   "uniswap_v2",
+   "uniswap_v3",
+   "uniswap_v2"
+  ],
+  "fees_ppm": [
+   3000,
+   500,
+   3000
+  ],
+  "path_complete": false,
+  "uncovered_in": [
+   "0xc00e94cb662c3520282e6f5717214004a7f26888"
+  ],
+  "uncovered_out": [
+   "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984"
+  ],
+  "start_token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+  "start_symbol": "WETH",
+  "gross_profit_start_units": 3.5708061032456e-05,
+  "gross_profit_eth": 3.5708061032456e-05,
+  "gross_source": "executor_net",
+  "profit_to": "executor",
+  "profit_recipient": null,
+  "sandwich_id": null,
+  "sandwich_net_eth": null,
+  "executor_net_start_units": 3.5708061032456e-05,
+  "priority_fee_eth": 0.0,
+  "coinbase_eth": 1.1272939643513e-05,
+  "weth_to_builder_eth": 0.0,
+  "paid_to_builder_eth": 1.1272939643513e-05,
+  "base_fee_eth": 2.352201027547e-05,
+  "fee_recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+  "tx_from": "0x7237c873c5765166e0dd021408ddbe6eeb58600c",
+  "tx_to": "0x0c8c5891a41078cef36970932d5c05dc1de7288b",
+  "receipt_recheck": "ok",
+  "receipt_note": ""
+ }
+]

@@ -1,0 +1,115 @@
+{
+ "source": "Wu, Sui, Thiery, Pai (2025), Measuring CEX-DEX Extracted Value and Searcher Profitability, arXiv:2507.13023v3, appendix A.1",
+ "searchers": {
+  "Wintermute": [
+   "0x0000006daea1723962647b7e189d311d757fb793",
+   "0x00000000ae347930bd1e7b0f35588b92280f9e75",
+   "0x0087bb802d9c0e343f00510000729031ce00bf27",
+   "0xaf0b0000f0210d0f421f0009c72406703b50506b",
+   "0x280027dd00ee0050d3f9d168efd6b40090009246",
+   "0x51c72848c68a965f66fa7a88855f9f7784502a7f",
+   "0x3b55732f6d3997a7d44a041b8496e1a60712a35f",
+   "0xec6fc9be2d5e505b40a2df8b0622cd25333823db"
+  ],
+  "SCP": [
+   "0xa69babef1ca67a37ffaf7a485dfff3382056e78c",
+   "0x56178a0d5f301baf6cf3e1cd53d9863437345bf9",
+   "0xa57bd00134b2850b2a1c55860c9e9ea100fdd6cf",
+   "0x4cb18386e5d1f34dc6eea834bf3534a970a3f8e7",
+   "0x5050e08626c499411b5d0e0b5af0e83d3fd82edf"
+  ],
+  "Kayle": [
+   "0xbc2c6cd5013585ac720160efcb1feced30837177",
+   "0x593ac83229d3099c57cc721540c4d535a7fbbfd6",
+   "0x9def7cde171841a9f0724124ca0b01a622d749e4",
+   "0x2e5ca1238654ad4adc4c60b34664b656da17d4da",
+   "0xfbd4cdb413e45a52e2c8312f670e9ce67e794c37",
+   "0x68d3a973e7272eb388022a5c6518d9b2a2e66fbf"
+  ],
+  "Galio": [
+   "0xe8cfad4c75a5e1caf939fd80afcf837dde340a69",
+   "0x1bf621aa9cee3f6154881c25041bb39aed4ca7cc",
+   "0x5dc62cea20b0e7c3607adcc61a885ff9369dbc60"
+  ],
+  "Shen": [
+   "0x6f1cdbbb4d53d226cf4b917bf768b94acbab6168",
+   "0xbfef411d9ae30c5b471d529c838f1abb7b65d67f",
+   "0xeff6cb8b614999d130e537751ee99724d01aa167"
+  ],
+  "Taric": [
+   "0x2d722c96f79d149dd21e9ef36f93fc12906ce9f8",
+   "0x767c8bb1574bee5d4fe35e27e0003c89d43c5121"
+  ],
+  "Lucian": [
+   "0x98c3d3183c4b8a650614ad179a1a98be0a8d6b8e"
+  ],
+  "Thresh": [
+   "0xef97b8a6cbb72feeccf5bc5e897078e9e53ee0a4",
+   "0x817648d73fd85c802cfde8a29eba9f68b783ca60"
+  ],
+  "Ahri": [
+   "0xd7f3fbe8c72a961a5515203eada59750437fa762",
+   "0x2deae6ce94d65ac1de19a1fc4bb160c4e02c92ef"
+  ],
+  "Riven": [
+   "0x053f661abf26d086194540f20f312e0d90a61302",
+   "0x752e87b5f1397e171d5383cec3d4c51a8d3c114b",
+   "0xaafb85ad4a412dd8adc49611496a7695a22f4aeb",
+   "0x32801ab1957aaad1c65289b51603373802b4e8bb",
+   "0xd198fbe60c49d4789525fc54567447518c7d2a11",
+   "0xb6613cc55866e282638006455390207c1d485be9",
+   "0xbeb5fd030ffb0fbc95d68113c1c796eff65526d7"
+  ],
+  "Darius": [
+   "0x28e261390adaa654f29dbe268109baf06e9b4cc4"
+  ],
+  "Karma": [
+   "0x807cf9a772d5a3f9cefbc1192e939d62f0d9bd38"
+  ],
+  "Bard": [
+   "0x360e051a25ca6decd2f0e91ea4c179a96c0e565e"
+  ],
+  "Senna": [
+   "0xd4bc53434c5e12cb41381a556c3c47e1a86e80e3",
+   "0x203e2349666c08a538266afaed434b388e01a657"
+  ],
+  "Maokai": [
+   "0x000000000dfde7deaf24138722987c9a6991e2d4"
+  ],
+  "Zed": [
+   "0xfbeedcfe378866dab6abbafd8b2986f5c1768737",
+   "0x99999999d116ffa7d76590de2f427d8e15aeb0b8"
+  ],
+  "Jinx": [
+   "0xd249942f6d417cbfdcb792b1229353b66c790726"
+  ],
+  "Tristana": [
+   "0x4a137fd5e7a256ef08a7de531a17d0be0cc7b6b6"
+  ],
+  "Graves": [
+   "0x33565e5e5bb57cce2c606e16b99f435a80adc674",
+   "0xc22d4ca2362c78b0f7e7c370484f9e191eb656cb"
+  ],
+  "Lux": [
+   "0x966d8c1f61bae657d577077abfbd7d896c09e242",
+   "0xa0b18cdf5f395d98c061b753d8dedb28c7aee450",
+   "0xc6fecdf760af24095cded954de7d81ab49f8bae1",
+   "0x12ff0e28318e53a6f91d42cf607963076af6c03f",
+   "0x15dc6e110423d97339105e6c377ce08191527e95",
+   "0x6d1d1ebe7da598194293784252659e862d55b52c"
+  ],
+  "Caitlyn": [
+   "0x70c66f3ce5a5387a70e2773d054eff572525c6f4",
+   "0x05f016765c6c601fd05a10dba1abe21a04f924a5"
+  ],
+  "Akali": [
+   "0xcfd4176f7975c70f800d87aeaca316270521595a",
+   "0x9ea3cda5c2adf0370454b9ee28786a068227b1a4",
+   "0x70e86223507724bf2c51fe3ac2cc78c67bfad366",
+   "0x73a8a6f5d9762ea5f1de193ec19cdf476c7e86b1"
+  ],
+  "Poppy": [
+   "0xe6ae75be7c9317af842b8f2c2cd6dc7f49f17184"
+  ]
+ }
+}
